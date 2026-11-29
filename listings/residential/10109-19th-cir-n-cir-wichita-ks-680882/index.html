@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Tucked away on a cul-de-sac in a beautifully kept neighborhood with no HOA, this spacious 3-bedroom, 3-bathroom ranch offers a wonderful blend of comfortable living, entertaining space, and outdoor enjoyment! The main floor features a separate sitting room along with an open-concept living room, dining area, and kitchen that makes gathering with friends and family a breeze. The generously sized primary suite is a true retreat, complete with a walk-in closet, separate vanities, a shower, and even a sauna! The second main-floor bedroom is larger than you&#39;d expect, with a huge walk-in closet and easy access to the hall bathroom, making it ideal as a guest suite or second primary. Halfway down the stairs, a mid-level walkout door leads straight to the backyard. Downstairs, the spacious rec room features a corner fireplace and plenty of room for movie nights, game tables, or your favorite hobbies. You&#39;ll also find a third bedroom with a walk-in closet, a full bathroom, and an impressive unfinished storage area stretching the length of the home, with substantial space ready to be finished out as a home gym, office, theater, or even another bedroom with the addition of an egress window. When warmer weather rolls around, enjoy the beautiful greenery from the back deck or patio, with plenty of space to relax and unwind. A storage shed adds extra room for lawn equipment, gardening supplies, and all your outdoor essentials. Neighbors here take great pride in their homes, and with no HOA fees or rules, you have the freedom to make this one truly your own. Complete with a 3-car garage, this home offers room to spread out both inside and out!</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="10109 19th Cir N Cir, Wichita, KS, 67212">
-        <input type="hidden" name="message" value="I am interested in the property at 10109 19th Cir N Cir, Wichita, KS, 67212 (MLS# 680882). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 10109 19th Cir N Cir, Wichita, KS, 67212 (MLS# 680882). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
