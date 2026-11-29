@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>The Delainey by Don Klausmeyer Construction pairs a kitchen made for gathering with a private primary suite and room to grow downstairs. Located in Foxfire Phase 2, this split-bedroom ranch offers 1,402 square feet on the main level, with 3 bedrooms and 2 baths. A large kitchen peninsula gives you room to prep dinner, set out appetizers, or pull up a stool and chat. Generous cabinet storage and a walk-in pantry with a built-in spice rack keep essentials close at hand, while quartz countertops, wide trim, and luxury vinyl plank flooring give the home a polished finish. Set apart from the other bedrooms, the primary suite features a vaulted ceiling and a bath with a dual-sink vanity, a linen closet, and a spacious walk-in closet. When you come in from the garage, a dedicated mudroom gives you a place to sit and slip off your shoes, with a roomy built-in bench and hooks for coats and bags. The separate laundry room is just off the mudroom. Enjoy some fresh air on the back deck, and make the most of the space downstairs when you’re ready. The full, unfinished view-out basement has room for two additional bedrooms, a full bath, and a large rec room. You can finish it down the road or ask the builder about finishing it for you. An irrigation well has already been installed so you&#39;ve got a head start on landscaping care. Foxfire is in the Derby school district, close to parks, shopping, and dining, with convenient access to McConnell Air Force Base and east Wichita. Visit the model Saturday through Thursday, 1–5 p.m., to learn more about the Delainey, see other available homes under construction, or explore homesites for a custom build. If Google Maps hasn’t caught up with our newest streets, turn onto Forest Park St. from 55th St. South between Woodlawn and Oliver.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="3407 Midway St, Derby, KS, 67037">
-        <input type="hidden" name="message" value="I am interested in the property at 3407 Midway St, Derby, KS, 67037 (MLS# 681953). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 3407 Midway St, Derby, KS, 67037 (MLS# 681953). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
