@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>A LOT of house for $325,000 in the Maize School District! If you’ve been willing to trade a little cosmetic updating for more space, a great floor plan and the opportunity to make a home your own, 3817 N Rutgers St in Maize, Kansas deserves a look. Step inside to find brand-new carpet on the main floor, a dramatic stone fireplace, soaring vaulted ceilings and abundant natural light. The open layout connects the living room, kitchen and dining areas, creating a comfortable flow for everyday living and entertaining. The kitchen offers solid-surface countertops, a large center island, stainless steel appliances, extensive cabinetry and generous workspace—all features that provide a great foundation for future updates. The spacious primary suite includes a private bath with dual sinks, jetted tub, tiled walk-in shower and walk-in closet. With 5 bedrooms and 3 bathrooms, there’s plenty of room to spread out, while the basement adds even more versatility. Portions of the wall-out basement have already been sheetrocked, giving the next owner a head start and an opportunity to complete and customize the space to fit their needs. What really sets this property apart is the combination of space, location, layout and potential. Located in the highly desirable Maize School District, this home gives buyers the opportunity to purchase at an attractive price point and make cosmetic improvements over time rather than paying a premium for someone else’s renovation. Bring your paint colors, your ideas and your Pinterest board—the foundation for a beautiful home is already here. Priced at $325,000, 3817 N Rutgers offers an exciting opportunity for buyers searching for a 5-bedroom, 3-bath home for sale in Maize, KS with new carpet, an open floor plan, vaulted ceilings, solid-surface countertops, a finished basement and room to build equity.</p>
     </div>
@@ -201,8 +203,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -212,13 +214,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="3817 Rutgers St, Maize, KS, 67101">
-        <input type="hidden" name="message" value="I am interested in the property at 3817 Rutgers St, Maize, KS, 67101 (MLS# 680202). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 3817 Rutgers St, Maize, KS, 67101 (MLS# 680202). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
