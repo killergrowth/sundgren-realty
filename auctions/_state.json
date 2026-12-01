@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-11-30T22:02:15.164Z",
+  "lastFetch": "2026-12-01T14:43:51.861Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -2991,9 +2991,10 @@
     },
     "173046": {
       "slug": "4640-nw-160th-st-burns-ks-66840-house-buildings-on-88-acres-173046",
-      "status": "accepting_bids",
+      "status": "complete",
       "name": "4640 NW 160th St., Burns KS 66840 – House & Buildings on 8.8 Acres",
-      "generated": "2026-10-31T16:55:48.795Z"
+      "generated": "2026-10-31T16:55:48.795Z",
+      "updated": "2026-12-01T14:43:55.834Z"
     },
     "173146": {
       "slug": "400-acres-reno-county-ks-near-kingman-pretty-prairie-3-tract-173146",
@@ -3003,9 +3004,10 @@
     },
     "173248": {
       "slug": "moveable-tiny-home-173248",
-      "status": "accepting_bids",
+      "status": "complete",
       "name": "Moveable Tiny Home",
-      "generated": "2026-11-04T01:04:27.626Z"
+      "generated": "2026-11-04T01:04:27.626Z",
+      "updated": "2026-12-01T14:43:55.833Z"
     },
     "173582": {
       "slug": "14547-sw-210th-st-rose-hill-ks-67133-3-bed-2-bath-home-60-x-173582",
