@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -138,7 +138,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Auction Date: BIDDING ENDS TUESDAY NOVEMBER 24, 2026 4:00 PM * Auction Location: ONLINE ONLY AUCTION! PROPERTY ADDRESS: 1204 E Park Glen St., Clearwater, KS 67026 * PROPERTY DESCRIPTION: The Clubhouse – A Unique Opportunity in Clearwater, Kansas. Located at 1204 E Park Glen St. in Clearwater, Kansas, The Clubhouse is a unique property offering plenty of possibilities for its next owner. Built by the Park Glen Estate HOA and now fully separated from the association, this building heads to auction with no HOA attached. The building features a spacious main room with a kitchenette, bathroom, and a separate utility room. Outside, you’ll find a nice yard, patio, and fire pit, creating a great setup for gatherings and time spent with family, friends, or neighbors. Conveniently located near Clearwater High School and the local ball fields, The Clubhouse could make an excellent spot to gather between games, host birthday parties, hold small meetings, or create a neighborhood hangout. Whether you’re looking for a gathering space, small event venue, or a property with a little creativity and vision, this is an opportunity to make it your own. With its layout, outdoor space, and great location, The Clubhouse offers a different kind of property with plenty of potential. Take a closer look at this one-of-a-kind Clearwater property. *The mailboxes will be removed from the property prior to closing.</p>
     </div>
@@ -191,8 +193,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -202,13 +204,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="1204 Park Glen St, Clearwater, KS, 67026">
-        <input type="hidden" name="message" value="I am interested in the property at 1204 Park Glen St, Clearwater, KS, 67026 (MLS# 681130). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 1204 Park Glen St, Clearwater, KS, 67026 (MLS# 681130). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
@@ -307,17 +309,17 @@
           <span class="listing-card-more">View Details &rarr;</span>
         </div>
       </a>
-      <a href="/listings/residential/10608-90th-st-augusta-ks-676431/" class="listing-card">
-        <img class="listing-card-img" src="https://cdn.repliers.io/southcentralkansas/IMG-676431_6706346247435258080.jpg" alt="10608 90th ST, Augusta, KS, 67010" loading="lazy">
+      <a href="/listings/residential/12339-boyer-rd-augusta-ks-682388/" class="listing-card">
+        <img class="listing-card-img" src="https://cdn.repliers.io/southcentralkansas/IMG-682388_bce89d14c67a4a29b3bbfcf688bc34190e29179eb32f458b1fb97b5a47f59806.jpg" alt="12339 Boyer Rd, Augusta, KS, 67010" loading="lazy">
         <div class="listing-card-body">
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
             <span class="listing-card-badge" style="background:#22c55e;">Active</span>
             <span class="listing-card-badge" style="background:#0ea5e9;">Residential</span>
           </div>
-          <p class="listing-card-address">10608 90th ST</p>
+          <p class="listing-card-address">12339 Boyer Rd</p>
           <p class="listing-card-meta"><i class="fas fa-map-marker-alt"></i>Augusta, KS</p>
-          <p class="listing-card-meta"><i class="fas fa-ruler-combined"></i>4 Bd · 3 Ba · 2,904 sq ft</p>
-          <p class="listing-card-price">$695,000</p>
+          <p class="listing-card-meta"><i class="fas fa-ruler-combined"></i>5 Bd · 3 Ba · 3,251 sq ft</p>
+          <p class="listing-card-price">$770,000</p>
           <span class="listing-card-more">View Details &rarr;</span>
         </div>
       </a>

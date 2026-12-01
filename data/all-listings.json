@@ -989,7 +989,7 @@
     "state": "KS",
     "lat": 37.680595,
     "lng": -97.398342,
-    "price": 79000,
+    "price": 69000,
     "beds": null,
     "baths": null,
     "sqft": "N/A or Lease",
@@ -1001,7 +1001,8 @@
     "isSundgren": true,
     "agentName": "Steven Hall",
     "agentPhone": "3162525409",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 79000
   },
   {
     "slug": "410-ohio-st-eureka-ks-675007",
@@ -8003,7 +8004,7 @@
     "state": "KS",
     "lat": 38.33353999,
     "lng": -98.20790697,
-    "price": 680000,
+    "price": 630000,
     "beds": null,
     "baths": null,
     "sqft": "5,001 - 10,000",
@@ -8016,7 +8017,7 @@
     "agentName": "Jacqueline Franklin",
     "agentPhone": "3166800667",
     "agentEmail": "",
-    "previousPrice": 700000
+    "previousPrice": 680000
   },
   {
     "slug": "12400-meadow-dr-wichita-ks-676810",
@@ -46579,7 +46580,7 @@
     "state": "KS",
     "lat": 37.77755,
     "lng": -97.233015,
-    "price": 279900,
+    "price": 2000,
     "beds": 4,
     "baths": 2,
     "sqft": "1599",
@@ -46592,7 +46593,7 @@
     "agentName": "Basem Krichati",
     "agentPhone": "3165160139",
     "agentEmail": "",
-    "previousPrice": 289900
+    "previousPrice": 279900
   },
   {
     "slug": "1526-cedar-tree-st-park-city-ks-675831",
@@ -56042,7 +56043,7 @@
     "state": "KS",
     "lat": 37.833582,
     "lng": -96.843114,
-    "price": 255000,
+    "price": 248000,
     "beds": 3,
     "baths": 2,
     "sqft": "2104",
@@ -56054,7 +56055,8 @@
     "isSundgren": false,
     "agentName": "Wayne Watts",
     "agentPhone": "3163770681",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 255000
   },
   {
     "slug": "1631-clarence-ave-wichita-ks-675567",
@@ -72182,7 +72184,7 @@
     "state": "KS",
     "lat": 37.269386,
     "lng": -97.385281,
-    "price": 189900,
+    "price": 184900,
     "beds": 3,
     "baths": 2,
     "sqft": "1754",
@@ -72195,7 +72197,7 @@
     "agentName": "Rachel Westmoreland",
     "agentPhone": "6203260633",
     "agentEmail": "",
-    "previousPrice": 194900
+    "previousPrice": 189900
   },
   {
     "slug": "5312-rolly-st-wichita-ks-674367",
@@ -94851,7 +94853,7 @@
     "state": "KS",
     "lat": 37.670277,
     "lng": -97.338518,
-    "price": 105000,
+    "price": 99900,
     "beds": 4,
     "baths": 2,
     "sqft": "1417",
@@ -94864,7 +94866,7 @@
     "agentName": "Justin Chandler",
     "agentPhone": "3163717764",
     "agentEmail": "",
-    "previousPrice": 115000
+    "previousPrice": 105000
   },
   {
     "slug": "2014-woodlawn-blvd-derby-ks-672775",
@@ -115241,7 +115243,7 @@
     "state": "KS",
     "lat": 38.169803,
     "lng": -97.113354,
-    "price": 34900,
+    "price": 29900,
     "beds": null,
     "baths": null,
     "sqft": "2,000 or Less",
@@ -115254,7 +115256,7 @@
     "agentName": "Andrew Jones",
     "agentPhone": "3163232790",
     "agentEmail": "",
-    "previousPrice": 40000
+    "previousPrice": 34900
   },
   {
     "slug": "1024-greenwood-ave-wichita-ks-677350",
