@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-01T14:43:51.861Z",
+  "lastFetch": "2026-12-02T12:55:53.858Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -2979,9 +2979,10 @@
     },
     "172603": {
       "slug": "742-acres-whitewater-river-tillable-bottom-ground-near-towan-172603",
-      "status": "accepting_bids",
+      "status": "complete",
       "name": "74.2 Acres Whitewater River Tillable Bottom Ground Near Towanda – Butler County, Kansas",
-      "generated": "2026-10-24T20:22:17.224Z"
+      "generated": "2026-10-24T20:22:17.224Z",
+      "updated": "2026-12-02T12:55:58.280Z"
     },
     "172952": {
       "slug": "80-acres-sedgwick-county-kansas-pasture-pond-rural-water-met-172952",
@@ -2993,8 +2994,7 @@
       "slug": "4640-nw-160th-st-burns-ks-66840-house-buildings-on-88-acres-173046",
       "status": "complete",
       "name": "4640 NW 160th St., Burns KS 66840 – House & Buildings on 8.8 Acres",
-      "generated": "2026-10-31T16:55:48.795Z",
-      "updated": "2026-12-01T14:43:55.834Z"
+      "generated": "2026-10-31T16:55:48.795Z"
     },
     "173146": {
       "slug": "400-acres-reno-county-ks-near-kingman-pretty-prairie-3-tract-173146",
@@ -3006,8 +3006,7 @@
       "slug": "moveable-tiny-home-173248",
       "status": "complete",
       "name": "Moveable Tiny Home",
-      "generated": "2026-11-04T01:04:27.626Z",
-      "updated": "2026-12-01T14:43:55.833Z"
+      "generated": "2026-11-04T01:04:27.626Z"
     },
     "173582": {
       "slug": "14547-sw-210th-st-rose-hill-ks-67133-3-bed-2-bath-home-60-x-173582",
