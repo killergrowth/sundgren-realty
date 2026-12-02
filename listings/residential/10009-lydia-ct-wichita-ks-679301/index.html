@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Don&#39;t miss this Price Adjustment Opportunity!! Some properties offer more than a Home—they offer a setting that is hard to duplicate. Discover the Possibilities --- FULL-BRICK HOME | APPROX. ½ ACRE | 6 BEDROOMS | OVERSIZED 3-CAR GARAGE | RARE PARK-SIDE SETTING. A home offering this combination of space, quality, and privacy is a rare find. Set alongside the natural beauty of Pawnee Prairie Park, 10009 W Lydia Ct, Wichita, KS, combines timeless full-brick construction, generous living spaces, and mature landscaping on approximately ½ acre in the desirable Goddard School District. From the inviting covered front porch to the welcoming foyer featuring tile flooring, 9-foot ceilings, and 4-foot-wide doors and hallways throughout the home. The main level is designed for both comfortable everyday living and memorable gatherings, with multiple living areas, wood-burning fireplace with gas starter, and a spaciously covered deck overlooking the private park-side setting. The kitchen is exceptionally offering Corian countertops, an undermount solid-surface sink, abundant cabinetry with pull-out drawers, two large lazy Susans, and a generous walk-in pantry. A large kitchen window captures the peaceful backyard view, while the dining area features a built-in glass-front hutch. The spacious primary suite offers a private retreat with an 18.7&#39; x 15.8’-bedroom, generous walk-in closet, and ensuite bath with double sinks, soaker tub and tile shower. Two additional main-floor bedrooms, a full bath with jetted tub, and a half bath provide flexibility for family and guests. One bedroom is currently used as an office and includes built-in cabinetry, while its closet is plumbed for a main-floor laundry option. The lower level expands the living possibilities with a large recreation room, second wood-burning fireplace with gas starter, beautiful wet bar, three additional bedrooms, full bath, spacious laundry area or craft/hobby space, and substantial storage. Whether hosting holidays, accommodating guests, pursuing hobbies, or simply spreading out, there is room to do it all. The outdoor setting is where this property truly distinguishes itself. Step onto the covered deck and enjoy the back yard. The wrought-iron fenced yard, sprinkler system, and irrigated flowerbeds supplied by a private irrigation well. The oversized 3-car garage is another standout feature, with insulation, sheetrock, built-in shelving, openers on all doors, and a hot-water faucet. A rear drive-through overhead door provides convenient access to the additional patio and backyard area. Two whole-house attic fans—one serving the home and one in the garage—along with zoned HVAC for bedroom and living areas add to the home&#39;s thoughtful functionality. Conveniently located minutes from Dwight D. Eisenhower National Airport, west Wichita&#39;s shopping, employment centers, dining, and entertainment, this property offers the rare balance of convenience and a peaceful park-side retreat. “End of the Trail” says it well— peaceful, private setting and natural beauty that surround this exceptional home. Explore the dedicated property website, interactive map, and floor plan, then schedule your private showing to experience this distinctive property firsthand.</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="10009 Lydia Ct, Wichita, KS, 67209">
-        <input type="hidden" name="message" value="I am interested in the property at 10009 Lydia Ct, Wichita, KS, 67209 (MLS# 679301). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 10009 Lydia Ct, Wichita, KS, 67209 (MLS# 679301). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

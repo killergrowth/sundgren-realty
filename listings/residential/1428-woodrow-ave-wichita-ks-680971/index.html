@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -143,7 +143,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Don&#39;t miss this opportunity to acquire a character-rich 1.5-story home in Wichita’s historic Riverside neighborhood! 1428 N Woodrow, Wichita, Ks 67203 Bidding Opens November: 14th @ 2:00 PM Bidding Ends November: 21st @ 2:00 PM A storybook 1937 home nestled in Wichita’s highly desirable Riverside neighborhood. Brimming with classic character and warmth, this 1.5-story traditional residence features rich original oak hardwood floors, timeless trim, and classic built-ins. The main level offers comfortable living with a spacious living room (15x12), formal dining area (11x12), functional kitchen (12x8), main-floor bedrooms, and full bath. Upstairs, a light-filled (30x16) finished attic space provides endless possibilities as a 3rd bedroom, home office, playroom, or creative studio. Down below, the partial basement houses laundry hookups and valuable extra storage. Step outside to your outdoor retreat featuring a fully fenced backyard with a patio, perfect for relaxing or entertaining. Parking is effortless with the detached 1-car garage and custom-built carport. Situated on a quiet 0.16-acre lot within walking distance to Riverside parks, museums, and local favorites—this gem offers incredible potential for homebuyers, investors, or renovators looking to bid and buy in Riverside! Property Highlights: Neighborhood: Desirable Riverside North subdivision Layout: 1.5-Story Traditional Home (1,110 Sq Ft AGLA) Bedrooms: 2-3 Bedrooms (includes a large 30x16 finished attic upper level) Bathrooms: 1 Full Bath on Main Level Interior Features: Original oak hardwood flooring, built-in shelving/storage, formal dining room, and light-filled main level Basement: 465 Sq Ft partial unfinished basement with laundry hookups &amp; storage space Exterior &amp; Lot: 0.16-Acre lot with fully fenced backyard, rear patio, and established trees Garaging: Detached 1-car garage with attached custom carport Schools: USD 259 — Woodland Elementary, Marshall Middle, North High Year Built: 1937</p>
     </div>
@@ -200,8 +202,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -211,13 +213,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="1428 Woodrow Ave, Wichita, KS, 67203">
-        <input type="hidden" name="message" value="I am interested in the property at 1428 Woodrow Ave, Wichita, KS, 67203 (MLS# 680971). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 1428 Woodrow Ave, Wichita, KS, 67203 (MLS# 680971). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

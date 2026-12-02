@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -143,7 +143,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Auction Date: BIDDING ENDS MONDAY NOVEMBER 30, 2026 4:00 PM * Auction Location: ONLINE ONLY AUCTION! * PROPERTY DESCRIPTION: We are excited to present a unique opportunity to experience a rural lifestyle with this well-maintained 4-bedroom, 2-bath home situated on 8.8 acres between Burns and El Dorado in Butler County, Kansas. Room to spread out, usable acreage, and excellent outbuildings for hobbies, livestock, equipment, or storage. The home features approximately 1,200 square feet of finished living space on the main level, with 2 bedrooms and 1 full bath. The full, mostly finished basement provides an additional 2 bedrooms, a full bath, and a basement safe room. All-new carpet throughout gives the home a fresh feel. Built in 1965, the home received a new foundation in 2012, and the roof was new in 2019. Outside, the 8.8 acres offer a wonderful mix of tillable farm ground, mature trees, and native Flint Hills pasture. Whether you’re looking for a little acreage to farm, garden, room for animals, space to enjoy the outdoors, or simply a quieter country lifestyle, this property has plenty to offer. Additional improvements include 54&#39; x 72&#39; building, a detached garage with an attached woodshop area, and a playhouse. There is plenty of room for vehicles, tractors, equipment, storage, projects, and hobbies. Additional property features include: Rural water service to the home, Private water well supplying 5 exterior hydrants, Propane heat, Lagoon wastewater system. If you’re looking for a clean, sound, well-cared-for home with acreage, excellent shop space, and a beautiful mix of farmland, trees, and native Kansas pasture, this property checks all the boxes!</p>
     </div>
@@ -200,8 +202,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -211,13 +213,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="4640 160th St, Burns, KS, 66840">
-        <input type="hidden" name="message" value="I am interested in the property at 4640 160th St, Burns, KS, 66840 (MLS# 681313). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 4640 160th St, Burns, KS, 66840 (MLS# 681313). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

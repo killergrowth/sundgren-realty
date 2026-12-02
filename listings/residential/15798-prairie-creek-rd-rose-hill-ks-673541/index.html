@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Escape to peaceful country living with this beautifully remodeled rural property in Butler County offering the perfect mix of charm, function, and acreage! Situated on approximately 4.2 acres, this updated home features the hard-to-find combination of land, a large shop, modern updates, and the quiet lifestyle buyers are searching for. Inside, you’ll love the character of the original 1958 design blended with tasteful renovations throughout the kitchen, bathrooms, and main living spaces. The spacious primary suite includes an updated bathroom and closet, while the inviting living room, dining area, and fireplace create the cozy country feel everyone dreams about. Outside is where this property truly shines. A massive 60x40 shop provides endless possibilities for hobbies, equipment storage, livestock needs, small business use, workshop space, or recreational vehicles. Animal fencing is already in place, making this an ideal setup for hobby farmers, homesteaders, or anyone wanting room to roam. Enjoy peaceful mornings on the front porch overlooking the countryside while listening to the birds with your coffee in hand. Blackberry, raspberry, and strawberry plants add to the homestead appeal and natural beauty of the property. Major improvements include a newer roof (2023), newer HVAC system (2025), updated plumbing to septic (2024), remodeled interior spaces, updated flooring, paint, and more. Additional features include a mudroom/laundry room combination, attached 2-car garage, well water, septic system, and the privacy buyers are actively searching for in the Rose Hill and Butler County area. Buyer incentives make this property even more attractive! Buyers may receive a 1% lender credit through Matthew Rochat with LeaderOne Financial that can be applied toward closing costs, prepaid items, or discount points (subject to lender approval), helping make rural homeownership even more affordable. If you’ve been searching for acreage property in Butler County, a country home with land, a remodeled farmhouse feel, a home with a shop, horse property potential, hobby farm setup, or peaceful rural living near Wichita and Andover/Rose Hill/&amp; Derby, this property deserves a look!</p>
     </div>
@@ -213,8 +215,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -224,13 +226,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="15798 Prairie Creek Rd, Rose Hill, KS, 67133">
-        <input type="hidden" name="message" value="I am interested in the property at 15798 Prairie Creek Rd, Rose Hill, KS, 67133 (MLS# 673541). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 15798 Prairie Creek Rd, Rose Hill, KS, 67133 (MLS# 673541). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

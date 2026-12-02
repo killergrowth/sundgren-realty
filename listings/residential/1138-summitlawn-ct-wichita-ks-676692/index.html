@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Welcome home to this beautifully updated property featuring 3 bedrooms and 2 fully renovated bathrooms on the main floor. The stunning kitchen has been completely remodeled with 42-inch cabinetry, granite countertops, pull-out cabinet drawers, new sink, faucets, modern lighting, under-cabinet lighting, and a charming breakfast nook. New luxury vinyl flooring, along with LED lighting throughout, create a bright, modern feel. The spacious living areas offer two sliding glass doors—one leading from the breakfast nook and the other opening to the backyard pool area. The finished basement provides three versatile rooms, perfect for a family room, game room, recreation area, home office, or bonus space. Major updates include all new windows, a new roof, and a newer A/C system. The luxurious primary bathroom features marble flooring and a beautifully tiled walk-in shower extending to the ceiling. Outside, you&#39;ll find a private, wood-fenced backyard with an abundance of concrete, a 14-foot gate providing access to a large concrete parking pad, an attached two-car garage, a detached garage with electricity, and an additional storage building. A private well services the sprinkler system, helping keep the lawn looking its best. The backyard pool offers great potential and is ready for your finishing touches, as it will need a new liner and pool cover. With its extensive updates, flexible living space, and exceptional garage and outdoor features, this home is a fantastic opportunity to make your own.</p>
     </div>
@@ -201,8 +203,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -212,13 +214,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="1138 Summitlawn Ct, Wichita, KS, 67212">
-        <input type="hidden" name="message" value="I am interested in the property at 1138 Summitlawn Ct, Wichita, KS, 67212 (MLS# 676692). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 1138 Summitlawn Ct, Wichita, KS, 67212 (MLS# 676692). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
@@ -317,17 +319,17 @@
           <span class="listing-card-more">View Details &rarr;</span>
         </div>
       </a>
-      <a href="/listings/residential/10608-90th-st-augusta-ks-676431/" class="listing-card">
-        <img class="listing-card-img" src="https://cdn.repliers.io/southcentralkansas/IMG-676431_6706346247435258080.jpg" alt="10608 90th ST, Augusta, KS, 67010" loading="lazy">
+      <a href="/listings/residential/12339-boyer-rd-augusta-ks-682388/" class="listing-card">
+        <img class="listing-card-img" src="https://cdn.repliers.io/southcentralkansas/IMG-682388_bce89d14c67a4a29b3bbfcf688bc34190e29179eb32f458b1fb97b5a47f59806.jpg" alt="12339 Boyer Rd, Augusta, KS, 67010" loading="lazy">
         <div class="listing-card-body">
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
             <span class="listing-card-badge" style="background:#22c55e;">Active</span>
             <span class="listing-card-badge" style="background:#0ea5e9;">Residential</span>
           </div>
-          <p class="listing-card-address">10608 90th ST</p>
+          <p class="listing-card-address">12339 Boyer Rd</p>
           <p class="listing-card-meta"><i class="fas fa-map-marker-alt"></i>Augusta, KS</p>
-          <p class="listing-card-meta"><i class="fas fa-ruler-combined"></i>4 Bd · 3 Ba · 2,904 sq ft</p>
-          <p class="listing-card-price">$695,000</p>
+          <p class="listing-card-meta"><i class="fas fa-ruler-combined"></i>5 Bd · 3 Ba · 3,251 sq ft</p>
+          <p class="listing-card-price">$770,000</p>
           <span class="listing-card-more">View Details &rarr;</span>
         </div>
       </a>
