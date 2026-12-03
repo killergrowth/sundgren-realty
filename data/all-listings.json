@@ -220,7 +220,7 @@
     "state": "KS",
     "lat": 37.205362,
     "lng": -97.000956,
-    "price": 325000,
+    "price": 305000,
     "beds": 2,
     "baths": 1,
     "sqft": "1152",
@@ -233,7 +233,7 @@
     "agentName": "Tamara Cooley",
     "agentPhone": "6202222356",
     "agentEmail": "",
-    "previousPrice": 345000
+    "previousPrice": 325000
   },
   {
     "slug": "635-central-ave-el-dorado-ks-675644",
@@ -5826,7 +5826,7 @@
     "state": "KS",
     "lat": 37.905466,
     "lng": -97.351754,
-    "price": 849900,
+    "price": 824900,
     "beds": 4,
     "baths": 3,
     "sqft": "5175",
@@ -5838,7 +5838,8 @@
     "isSundgren": false,
     "agentName": "Jose Medina",
     "agentPhone": "3166315151",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 849900
   },
   {
     "slug": "198-ciderbluff-st-goddard-ks-670026",
@@ -9449,7 +9450,7 @@
     "state": "KS",
     "lat": 37.617734,
     "lng": -97.233959,
-    "price": 510000,
+    "price": 499000,
     "beds": 5,
     "baths": 4,
     "sqft": "3109",
@@ -9462,7 +9463,7 @@
     "agentName": "Nicolle Jausel",
     "agentPhone": "3166402564",
     "agentEmail": "",
-    "previousPrice": 535000
+    "previousPrice": 510000
   },
   {
     "slug": "435-130th-st-s-st-south-haven-ks-676399",
@@ -54578,7 +54579,7 @@
     "state": "KS",
     "lat": 38.362,
     "lng": -97.675286,
-    "price": 253000,
+    "price": 248000,
     "beds": 4,
     "baths": 3,
     "sqft": "2510",
@@ -54591,7 +54592,7 @@
     "agentName": "Mark Bird",
     "agentPhone": "7855020036",
     "agentEmail": "",
-    "previousPrice": 258000
+    "previousPrice": 253000
   },
   {
     "slug": "11709-scarlett-ct-maize-ks-674821",
@@ -73068,7 +73069,7 @@
     "state": "KS",
     "lat": 37.63988,
     "lng": -97.476657,
-    "price": 184900,
+    "price": 180000,
     "beds": 3,
     "baths": 2,
     "sqft": "1195",
@@ -73081,7 +73082,7 @@
     "agentName": "Tammy Schmidt",
     "agentPhone": "3166172356",
     "agentEmail": "",
-    "previousPrice": 189900
+    "previousPrice": 184900
   },
   {
     "slug": "2922-cedar-crest-wichita-ks-675464",
@@ -73092,7 +73093,7 @@
     "state": "KS",
     "lat": 37.63988,
     "lng": -97.476657,
-    "price": 184900,
+    "price": 180000,
     "beds": 3,
     "baths": 2,
     "sqft": "1195",
@@ -73105,7 +73106,7 @@
     "agentName": "Tammy Schmidt",
     "agentPhone": "3166172356",
     "agentEmail": "",
-    "previousPrice": 189900
+    "previousPrice": 184900
   },
   {
     "slug": "16904-leyland-st-goddard-ks-675096",
