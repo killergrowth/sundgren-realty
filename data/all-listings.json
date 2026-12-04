@@ -5177,7 +5177,7 @@
     "state": "KS",
     "lat": 37.925806,
     "lng": -96.022598,
-    "price": 849000,
+    "price": 826000,
     "beds": 3,
     "baths": 3,
     "sqft": "2752",
@@ -5190,7 +5190,7 @@
     "agentName": "Kari Higgins",
     "agentPhone": "3169904383",
     "agentEmail": "",
-    "previousPrice": 899000
+    "previousPrice": 849000
   },
   {
     "slug": "226-prairie-point-ct-andover-ks-672270",
@@ -18776,7 +18776,7 @@
     "state": "KS",
     "lat": 37.765573,
     "lng": -97.454319,
-    "price": 457805,
+    "price": 445000,
     "beds": 5,
     "baths": 3,
     "sqft": "2484",
@@ -18788,7 +18788,8 @@
     "isSundgren": false,
     "agentName": "Carol Phipps",
     "agentPhone": "3166481199",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 457805
   },
   {
     "slug": "4997-emerald-ct-maize-ks-665673",
@@ -44728,7 +44729,7 @@
     "state": "KS",
     "lat": 37.714798,
     "lng": -97.111671,
-    "price": 297786,
+    "price": 349932,
     "beds": 3,
     "baths": 2,
     "sqft": "1313",
@@ -55834,7 +55835,7 @@
     "state": "KS",
     "lat": 37.230785,
     "lng": -96.979826,
-    "price": 230000,
+    "price": 220000,
     "beds": 3,
     "baths": 2,
     "sqft": "2132",
@@ -55847,7 +55848,7 @@
     "agentName": "Tiffany Ribordy",
     "agentPhone": "3163476052",
     "agentEmail": "",
-    "previousPrice": 239000
+    "previousPrice": 230000
   },
   {
     "slug": "330-firefly-st-wichita-ks-677533",
@@ -100607,7 +100608,7 @@
     "state": "KS",
     "lat": 38.026009,
     "lng": -97.669105,
-    "price": 100000,
+    "price": 75000,
     "beds": 4,
     "baths": 2,
     "sqft": "1296",
@@ -100619,7 +100620,8 @@
     "isSundgren": false,
     "agentName": "Jacob Henderson",
     "agentPhone": "3166500372",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 100000
   },
   {
     "slug": "231-exposition-ave-wichita-ks-675042",
@@ -102689,7 +102691,7 @@
     "state": "KS",
     "lat": 37.23795798,
     "lng": -97.001934,
-    "price": 90000,
+    "price": 75000,
     "beds": 3,
     "baths": 1,
     "sqft": "923",
@@ -102701,7 +102703,8 @@
     "isSundgren": false,
     "agentName": "Haley Diggs",
     "agentPhone": "3166652900",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 90000
   },
   {
     "slug": "169-blackjack-rd-toronto-ks-672940",

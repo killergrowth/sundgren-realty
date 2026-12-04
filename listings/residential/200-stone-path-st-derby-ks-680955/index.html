@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>There&#39;s something about a home with character that you just can&#39;t recreate. Located in Derby&#39;s Stone Creek neighborhood, 200 Stone Path offers 5 bedrooms, 3 bathrooms, and 2,450 square feet of living space with beautiful woodwork, thoughtful architectural details, and a floor plan that makes great use of the space. The main living room features vaulted ceilings, a beautiful fireplace with a wood mantel, and plenty of natural light. You&#39;ll notice the attention to detail throughout, from the rich wood trim and cabinetry to the softer architectural lines that give this home its own personality. The kitchen is tucked just off the dining area, offering a little separation from the main living space while still keeping everything connected. All kitchen appliances stay! The main floor also features a spacious primary suite with a walk-in closet, double sinks, a separate shower, and a bathtub. And one of those everyday conveniences buyers love? Main-floor laundry! No carrying baskets up and down the stairs. Downstairs, the walkout basement adds even more living space and flexibility. With five bedrooms throughout the home, there&#39;s room for guests, a home office, hobbies, or whatever fits your needs. The outdoor space is another highlight. Step directly from the dining area onto the elevated deck, or enjoy the spacious covered patio below with access from the walkout basement. Two separate outdoor spaces make it easy to enjoy the backyard in just about any weather. If you&#39;ve been searching for a home in Derby with room to spread out, a functional layout, and details that set it apart, 200 Stone Path is one you&#39;ll want to see in person.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="200 Stone Path St, Derby, KS, 67037">
-        <input type="hidden" name="message" value="I am interested in the property at 200 Stone Path St, Derby, KS, 67037 (MLS# 680955). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 200 Stone Path St, Derby, KS, 67037 (MLS# 680955). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

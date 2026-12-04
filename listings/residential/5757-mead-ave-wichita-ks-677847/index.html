@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Beautifully updated 5-bedroom, 2-bath home in the Haysville School District offers space, flexibility, and thoughtful improvements throughout—not just a quick cosmetic refresh! There is nothing to do here but move in! Situated on a large 1/2 acre corner lot, the home features fresh paint, new flooring, new light fixtures, outlets, switches, sinks, faucets, New AC unit 2026, New Water Heater 2024, and more! The spacious L-shaped living area with built-in shelving offers plenty of flexibility for living, dining, office, or play space. The beautifully remodeled kitchen is a cooks dream with new custom cabinets, countertops, a gourmet workstation sink with waterfall faucet, pull-down sprayer, glass/bottle rinser, cutting board, wash basin, and strainer basin and more, plus a new dishwasher. The gas stove boasts 4 burners and a center cast iron griddle! All appliances stay! Modern details continue into the bathrooms with updated, uniquely styled faucets, new sinks, while solid-surface shower and tub/shower surrounds provide easy maintenance and have new shower fixtures and tub faucet. The spacious primary suite includes a private bath and walk-in closet. Main-floor laundry with cabinet storage above adds everyday convenience, and the washer and dryer stay with the home. Located just off the kitchen - a separate mudroom is the perfect dropzone for shoes, coats, backpacks, and everyday essentials adding even more functionality. Step out of the mudroom onto the new deck and the fenced back yard area - perfect for BBQs, pets, play or entertaining. The finished basement space features an egress window and walk-in closet, allowing flexible use as a bedroom or additional TV area. Outside, you&#39;ll find low-maintenance metal siding on the house, new siding on the detached 2-car garage &amp; storage shed and two driveways with ample off-street parking. With extensive updates, New AC unit 2026, New water heater 2024, flexible living spaces, fenced in back yard area, abundant storage, included appliances, great parking, large lot for storing a boat or other items and thoughtful details throughout, 5757 S. Mead Ave. offers a lot of home in one versatile package!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="5757 Mead Ave, Wichita, KS, 67216">
-        <input type="hidden" name="message" value="I am interested in the property at 5757 Mead Ave, Wichita, KS, 67216 (MLS# 677847). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 5757 Mead Ave, Wichita, KS, 67216 (MLS# 677847). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
