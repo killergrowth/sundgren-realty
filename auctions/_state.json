@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-04T09:31:42.129Z",
+  "lastFetch": "2026-12-04T20:25:09.114Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3024,8 +3024,7 @@
       "slug": "retail-open-box-refurbished-repurposed-furniture-appliances-174213",
       "status": "complete",
       "name": "Retail & Open Box Furniture, Appliances & Accessories - El Dorado, KS",
-      "generated": "2026-11-19T20:04:19.536Z",
-      "updated": "2026-12-04T09:31:43.884Z"
+      "generated": "2026-11-19T20:04:19.536Z"
     },
     "174446": {
       "slug": "multiproperty-auction-3-homes-for-sale-in-el-dorado-kansas-174446",
