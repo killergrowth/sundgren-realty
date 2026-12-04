@@ -47885,7 +47885,7 @@
     "state": "KS",
     "lat": 37.711972,
     "lng": -97.247897,
-    "price": 265000,
+    "price": 245000,
     "beds": 3,
     "baths": 3,
     "sqft": "1792",
@@ -47898,7 +47898,7 @@
     "agentName": "Ronda Welsh",
     "agentPhone": "3164094431",
     "agentEmail": "",
-    "previousPrice": 275000
+    "previousPrice": 265000
   },
   {
     "slug": "821-50th-st-wichita-ks-677813",
@@ -69055,7 +69055,7 @@
     "state": "KS",
     "lat": 37.389942,
     "lng": -97.641536,
-    "price": 190000,
+    "price": 175000,
     "beds": null,
     "baths": null,
     "sqft": "3,001 - 5,000",
@@ -69068,7 +69068,7 @@
     "agentName": "Carrissa Wells",
     "agentPhone": "3166507637",
     "agentEmail": "",
-    "previousPrice": 200000
+    "previousPrice": 190000
   },
   {
     "slug": "12041206-jefferson-st-wichita-ks-678055",
@@ -102295,7 +102295,7 @@
     "state": "KS",
     "lat": 37.712125,
     "lng": -97.334119,
-    "price": 79990,
+    "price": 74990,
     "beds": 2,
     "baths": 1,
     "sqft": "960",
@@ -102308,7 +102308,7 @@
     "agentName": "Josh Roy",
     "agentPhone": "3166656799",
     "agentEmail": "",
-    "previousPrice": 84900
+    "previousPrice": 79990
   },
   {
     "slug": "1509-2nd-st-arkansas-city-ks-674931",
