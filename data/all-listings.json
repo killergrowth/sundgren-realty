@@ -35183,7 +35183,7 @@
     "state": "KS",
     "lat": 37.831124,
     "lng": -97.34229,
-    "price": 349900,
+    "price": 299000,
     "beds": 4,
     "baths": 3,
     "sqft": "2026",
@@ -35195,7 +35195,8 @@
     "isSundgren": false,
     "agentName": "Cooper Nation",
     "agentPhone": "6206880521",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 349900
   },
   {
     "slug": "719-honeybrook-ln-derby-ks-678208",
@@ -43452,7 +43453,7 @@
     "state": "KS",
     "lat": 37.8402,
     "lng": -96.835183,
-    "price": 295000,
+    "price": 285000,
     "beds": 4,
     "baths": 2,
     "sqft": "1627",
@@ -43465,7 +43466,7 @@
     "agentName": "Josiah Beal",
     "agentPhone": "3162511498",
     "agentEmail": "",
-    "previousPrice": 300000
+    "previousPrice": 295000
   },
   {
     "slug": "4422-chase-ave-wichita-ks-676899",
