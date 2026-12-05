@@ -45978,7 +45978,7 @@
     "state": "KS",
     "lat": 37.677175,
     "lng": -97.489068,
-    "price": 290000,
+    "price": 285000,
     "beds": 4,
     "baths": 3,
     "sqft": "2271",
@@ -45990,7 +45990,8 @@
     "isSundgren": false,
     "agentName": "Tyler Sterrett",
     "agentPhone": "3163041197",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 290000
   },
   {
     "slug": "501-sweetwater-rd-maize-ks-678163",
