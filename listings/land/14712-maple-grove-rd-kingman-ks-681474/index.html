@@ -112,12 +112,14 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Land</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Land</span></div></div>
 
         
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Auction Date: BIDDING ENDS THURSDAY DECEMBER 3, 2026 4:00 PM * Auction Location: ONLINE ONLY AUCTION! * TRACT 1 OF 3 PROPERTY DESCRIPTION: 240+- acres of diverse Reno County, Kansas land offering outstanding hunting, agriculture production, pasture, and rural living! Located north of Kingman and west of Pretty Prairie, this versatile property offers an excellent combination of pasture, tillable farm ground, wildlife habitat, and established improvements. Whether you’re looking for a premier hunting property, a working farm, a weekend getaway, or a place to enjoy the Kansas outdoors, this property has plenty to offer. The property features a single-wide mobile home with a stick-built addition, providing a place to stay and enjoy the land. The home has an existing water well, septic system, and electric meter. Additional improvements include: 100&#39; x 60&#39; farm utility and storage shed, 32&#39; x 28&#39; tool shed, Other misc. utility buildings, Livestock pens, Established pasture ground, Tillable farm ground, Pond, Natural wet-weather draw, Easy access from afar! Located just 4 miles from Kingman Municipal Airport. Outstanding Kansas Hunting! In addition to quick and easy drives to both Kingman and Pretty Prairie, this property is also less than 1 mile from Hooray Ranch, a world-class, five-star luxury hunting compound and agritourism lodge Hooray Ranch is widely regarded as one of the premier waterfowl, whitetail deer, turkey, and wingshooting destinations in North America. This property offers excellent wildlife habitat and recreational opportunities. Enjoy great Kansas whitetail deer hunting, along with good pheasant, turkey and quail numbers. The combination of pasture, agricultural ground, water, and natural cover creates an attractive environment for wildlife. Located along the Central Flyway migration pattern, known as a top destination for duck and goose hunting, this property would be a prime candidate for waterfowl development. With its mix of productive ground, livestock facilities, substantial storage buildings, water features, and hunting opportunities, this 240± acre property offers something for everyone. A great opportunity to own a versatile piece of Kansas land with room to farm, hunt, enjoy the outdoors, and make it your own! Invest In Land! MANNER OF AUCTION: These Tracts will sell individually and in numerical order. Bidding on Tract 2 will not begin concluding until 5 minutes after the conclusion of Tract 1, and Bidding on Tract 3 will not begin concluding until 5 minutes after the conclusion of Tract 2.</p>
     </div>
@@ -158,8 +160,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -169,13 +171,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="14712 Maple Grove Rd, Kingman, KS, 67068">
-        <input type="hidden" name="message" value="I am interested in the property at 14712 Maple Grove Rd, Kingman, KS, 67068 (MLS# 681474). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 14712 Maple Grove Rd, Kingman, KS, 67068 (MLS# 681474). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

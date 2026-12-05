@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -143,7 +143,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Renovate, build, or expand! 5 acres of opportunity between Derby and southeast Wichita! Situated just off blacktop Greenwich Road and a short drive from McConnell Air Force Base, this property combines a convenient location with space to renovate, build, or expand. Featuring an approximately 1800 square foot earth-sheltered home, this property will be offered at online-only auction. Location &amp; Access: Enjoy acreage living with Derby and southeast Wichita close by! This location provides convenient access to shopping, dining, employment, and everyday services while offering room to spread out beyond a typical residential lot. Nearby Greenwich Road provides blacktop access to the surrounding area, and proximity to McConnell Air Force Base adds to the property&#39;s convenient position within the Wichita metro. Opportunity &amp; Potential: Bring your ideas and explore the possibilities this 5-acre property offers. Fix up the existing home, explore building a new home, or consider adding a shop alongside the current residence. Whether your plans involve a renovation project or a different long-term vision for the acreage, the combination of location and usable space makes this a property worth a closer look. Earth-Sheltered Home &amp; Acreage: Built in 1985, the existing home has custom architectural design and features 2 bedrooms, 2 bathrooms, an attached garage, and approximately 1800 square feet of living space. Its earth-sheltered design helps moderate indoor temperatures, supporting comfortable conditions through hot Kansas summers and cold winters while potentially reducing heating and cooling demands. A water well and yard irrigation system provide practical benefits for maintaining the grounds. Auction &amp; Buyer Information: This property will be offered at online-only auction on November 17th, 2026. An inspection report is available for potential buyers to review, providing an opportunity to learn more about the home&#39;s condition before bidding. The property is selling &quot;as-is, where-is&quot; with no contingencies. Property Highlights: - 5 acres between Derby and southeast Wichita - Just off blacktop Greenwich Road - Near McConnell Air Force Base - Approximately 1800 square foot earth-sheltered home - 2 bedrooms, 2 bathrooms, and an attached garage - Opportunity to renovate the existing home - Space to explore a new home or shop - Water well and yard irrigation system - Inspection report available for potential buyers Location, acreage, and the opportunity to make it your own!</p>
     </div>
@@ -200,8 +202,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -211,13 +213,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="5250 Emblem St, Derby, KS, 67037">
-        <input type="hidden" name="message" value="I am interested in the property at 5250 Emblem St, Derby, KS, 67037 (MLS# 680916). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 5250 Emblem St, Derby, KS, 67037 (MLS# 680916). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
