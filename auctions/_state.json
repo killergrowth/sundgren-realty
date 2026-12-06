@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-05T19:58:01.328Z",
+  "lastFetch": "2026-12-06T02:06:21.521Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3042,8 +3042,7 @@
       "slug": "scaffolding-quality-tools-implements-antiques-more-live-auct-174693",
       "status": "complete",
       "name": "Scaffolding, Quality Tools, Implements, Antiques & MORE – Live Auction in El Dorado",
-      "generated": "2026-11-26T01:39:32.404Z",
-      "updated": "2026-12-05T19:58:02.563Z"
+      "generated": "2026-11-26T01:39:32.404Z"
     }
   }
 }
