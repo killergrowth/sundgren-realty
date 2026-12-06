@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Welcome to this stunning, nearly 1700 SF zero entry patio home in the highly desirable Courtyard at The Oaks. Built just 6 years ago, this meticulously maintained residence offers a perfect blend of comfort, convenience, &amp; luxury. The heart of the home is an expansive gourmet kitchen featuring beautiful granite countertops, an elongated island perfect for meal prep &amp; casual dining, a gas cooktop w/overhead vented hood, &amp; spacious walk-in pantry. The formal dining area is bathed in natural light, offering lovely views of your private outdoor living space. The living room serves as a sophisticated focal point w/striking fireplace wall &amp; custom mantle designed to accommodate a large television. The primary suite is a true retreat featuring glass door that opens to a fully screened patio for pest-free relaxation. The attached ensuite bathroom is designed with/dual sink adult height granite vanity, a compartmentalized water closet, &amp; a roomy walk-in shower. A standout feature is the oversized walk-in closet which includes a convenient secondary door leading directly into the laundry room. The home offers a versatile front flex room with double French doors--perfect as a home office or a sun-drenched reading room. A second bedroom &amp; upgraded guest bathroom complete with an accessible walk-in whirlpool tub w/bench &amp; handheld shower provide comfort for all. Enjoy seamless indoor/outdoor living w/a side patio featuring a specialized, easy to clean sealed surface. The side yard is gorgeously landscaped w/large stone pavers &amp; low profile ground cover creating an elegant &amp; fully navigable path. The oversized 2 car garage is fully finished w/an attractive sealed floor &amp; includes a versatile alcove iperfect for workshop or storage or install of specialized storm shelter. Living in The Oaks means enjoying an exceptionally welcoming community. Residents have full access to a vibrant clubhouse, an inground pool, &amp; pickleball courts. With HOA dues of only $250/monthly, you can enjoy a maintenance-free lifestyle that includes all lawn mowing, watering, &amp; trash service. Experience the perfect balance of luxury &amp; ease in this exceptional neighborhood. Schedule your private tour today.</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="931 Clearlake ST, Derby, KS, 67037">
-        <input type="hidden" name="message" value="I am interested in the property at 931 Clearlake ST, Derby, KS, 67037 (MLS# 677751). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 931 Clearlake ST, Derby, KS, 67037 (MLS# 677751). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
