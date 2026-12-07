@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>INSTANT EQUITY...BELOW APPRAISAL!! Discover modern refinement in this 2024 custom-built Prairie-style ranch, nestled on a quiet 1.2-acre wooded lot at the end of a private cul-de-sac. This residence offers 4 bedrooms and 4 full bathrooms, with a highly functional floor plan ensuring all of the bedrooms have direct access to a bathroom. Need an additional bedroom? The office off the living room can legally count as a bedroom as it has doors, closet and windows (and a fun loft bed with ladder)! The main level features a chef-ready kitchen with an induction cooktop, hidden microwave, a large walk-in pantry with countertops and plug ins and space for an extra fridge or freezer (existing deep freezer is negotiable). Large kitchen island and eating bar with quartz that is open to the living room. Soft close hinges on the plethora of cabinetry. Daily convenience is paramount, evidenced by a dedicated drop zone off the oversized 3-car garage—equipped with an EV charger—and a laundry room with a sink. The home is built for the future with 400-amp electrical service and an all-electric design (but plumbed for gas). Zoned heat pumps, one for main level and one for the basement. The walk-out basement boasts 9-foot ceilings and includes a dedicated movie nook with ceiling plug and bracket all ready for your projector and a versatile flex space featuring a wall gym (negotiable). Additional custom details include a built-in drinking fountain with bottle filler. Over an acre lot with Apple and Peach trees. Trampoline remains and playset is negotiable. Located in the highly regarded Derby school district, this property perfectly balances peaceful, wooded privacy with modern, high-capacity features. Negotiable items include Bidet toilet seats in all bathrooms, playset, projector, washer, dryer, freezer and wall gym.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="429 Cedar Point Ct, Derby, KS, 67037">
-        <input type="hidden" name="message" value="I am interested in the property at 429 Cedar Point Ct, Derby, KS, 67037 (MLS# 677142). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 429 Cedar Point Ct, Derby, KS, 67037 (MLS# 677142). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

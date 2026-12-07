@@ -20288,7 +20288,7 @@
     "state": "KS",
     "lat": 37.735491,
     "lng": -97.192793,
-    "price": 444900,
+    "price": 443900,
     "beds": 5,
     "baths": 3,
     "sqft": "2832",
@@ -20300,7 +20300,8 @@
     "isSundgren": false,
     "agentName": "Mike King",
     "agentPhone": "3168414242",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 444900
   },
   {
     "slug": "810-robin-street-minneapolis-ks-676623",
