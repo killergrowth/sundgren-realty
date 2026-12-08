@@ -52331,7 +52331,7 @@
     "state": "KS",
     "lat": 37.710242,
     "lng": -97.466965,
-    "price": 270000,
+    "price": 265000,
     "beds": 3,
     "baths": 2,
     "sqft": "2784",
@@ -52343,7 +52343,8 @@
     "isSundgren": false,
     "agentName": "Catalina McNany",
     "agentPhone": "3163000049",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 270000
   },
   {
     "slug": "635-arbor-valley-way-valley-center-ks-675912",
@@ -60323,7 +60324,7 @@
     "state": "KS",
     "lat": 38.056581,
     "lng": -97.360497,
-    "price": 223500,
+    "price": 213500,
     "beds": 4,
     "baths": 3,
     "sqft": "2316",
@@ -60336,7 +60337,7 @@
     "agentName": "Randall Flickinger",
     "agentPhone": "6202458401",
     "agentEmail": "",
-    "previousPrice": 237900
+    "previousPrice": 223500
   },
   {
     "slug": "3150-elpyco-st-wichita-ks-677153",

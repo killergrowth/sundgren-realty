@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Well maintained and thoughtfully updated, this one-level home reflects the care of homeowners who have loved it and made meaningful improvements over the years, including important updates to the foundation and electrical. Comfortable living spaces, quality finishes, and beautiful stone accents add to its character both inside and out. Step inside through the welcoming foyer with its distinctive quarry tile and beautiful oak hardwood floors that extend throughout the majority of the home. The formal living room offers a comfortable gathering space and flows into the dining area, creating an inviting setting for entertaining. Just beyond, the family room features a fireplace and connects directly to the sunroom. The kitchen offers updated cabinetry, Corian countertops, a generous eating area, and appliances that remain with the home. A convenient laundry room is located just off the two-car garage. At the back of the home, the 11&#39; x 17&#39; sunroom (not included in AGLA sqft ) opens much like a screened porch, providing a bright and versatile space to enjoy the outdoors. The beautiful backyard is complete with a raised garden bed and a convenient storage shed. The primary suite features an updated en suite bathroom, while two additional bedrooms share a hall bath with a double-sink vanity. Storage is exceptional throughout, including numerous closets and a large walk-in cedar closet! Come see this well-loved home and all it has to offer while it&#39;s still available!</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="5623 Coe Dr, Wichita, KS, 67208">
-        <input type="hidden" name="message" value="I am interested in the property at 5623 Coe Dr, Wichita, KS, 67208 (MLS# 682059). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 5623 Coe Dr, Wichita, KS, 67208 (MLS# 682059). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

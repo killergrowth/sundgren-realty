@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Classic Ranch in the Heart of Westlink! Enjoy a little nostalgia as you spend your evenings relaxing on the front porch, waving to your neighbors as they stroll past on the sidewalk. As you step inside, you are greeted by a foyer that opens to a spacious living room featuring a large picture window and an open-railed stairway to the basement. The kitchen boasts an abundance of cabinetry, including a pantry, lazy Susan, eating bar. LVT flooring and newer stainless-steel appliances. Adjacent to the kitchen is a large dining area with a ceiling fan, LVT flooring and patio doors leading to the fantastic sunroom. The sunroom is something special with picture windows all the way around, lower venting windows, a vaulted ceiling, recessed lighting, ceiling fan and its own HVAC system for year-round enjoyment! The primary bedroom features its own half bath with medicine cabinet, tile floor, and convenient access to the shared tub/shower room. The hall bath boasts a large solid-surface vanity and access to the tub/shower room, which features tile flooring and a window. Completing the main floor are two more nice-sized bedrooms, both with large double windows. Downstairs you&#39;ll find a spacious family room with chair rail molding, two large bedrooms with daylight windows and a full bath featuring a tub with tile shower surround and a large vanity. The attached garage is fully drywalled and painted with two garage door openers and a convenient walk-through door to the backyard. Out back, you&#39;ll find a great place to relax on the patio overlooking the nicely landscaped yard, kept looking its best with a sprinkler system. Completing the backyard is a fantastic 12&#39; x 20&#39; storage shed with its own covered patio, double-door entry and electricity, making it a great space for storage, hobbies or a workshop! With five bedrooms, a fantastic sunroom, great outdoor living spaces and a wonderful Westlink location, this classic ranch has so much to offer!</p>
     </div>
@@ -201,8 +203,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -212,13 +214,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="9911 10th, Wichita, KS, 67212">
-        <input type="hidden" name="message" value="I am interested in the property at 9911 10th, Wichita, KS, 67212 (MLS# 682492). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 9911 10th, Wichita, KS, 67212 (MLS# 682492). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
