@@ -21757,7 +21757,7 @@
     "state": "KS",
     "lat": 38.839999,
     "lng": -97.607641,
-    "price": 425000,
+    "price": 410000,
     "beds": null,
     "baths": null,
     "sqft": "10,001 - 20,000",
@@ -21769,7 +21769,8 @@
     "isSundgren": false,
     "agentName": "Todd Welsh",
     "agentPhone": "7858205900",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 425000
   },
   {
     "slug": "36-melody-ln-wellington-ks-670263",
@@ -28658,7 +28659,7 @@
     "state": "KS",
     "lat": 37.716631,
     "lng": -97.140399,
-    "price": 330000,
+    "price": 325000,
     "beds": 4,
     "baths": 3,
     "sqft": "2901",
@@ -28671,7 +28672,7 @@
     "agentName": "Jordan Hoefler",
     "agentPhone": "3162599333",
     "agentEmail": "",
-    "previousPrice": 349900
+    "previousPrice": 330000
   },
   {
     "slug": "38213823-bluelake-ct-wichita-ks-677595",
@@ -34308,7 +34309,7 @@
     "state": "KS",
     "lat": 37.77619,
     "lng": -97.252685,
-    "price": 335000,
+    "price": 329900,
     "beds": 4,
     "baths": 3,
     "sqft": "2108",
@@ -34321,7 +34322,7 @@
     "agentName": "Amanda J Rempe",
     "agentPhone": "3169901497",
     "agentEmail": "",
-    "previousPrice": 339900
+    "previousPrice": 335000
   },
   {
     "slug": "1009-ruth-ann-dr-dodge-city-ks-676089",

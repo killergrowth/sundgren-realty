@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Welcome to 1943 Rolling Hills Cir, a 1.5-story, 3-bedroom, 2.5-bath Salina home with 2,374 square feet above ground. It was built in 1976, remodeled in 1999, and has an attached two-car garage and a wide concrete driveway. Major systems have already been updated. Updates: -DECRA stone-coated steel roof with extra insulation and a 50-year warranty transferable to the new owner; Steel siding and Pella triple-pane windows and patio door with blinds; Lennox furnace and A/C with S40 smart thermostat (2026), Rheem water heater (2019) and vent cleaning (2025); New garage door and new sealed 4000 psi garage floor (2026); Sewer line replaced under the driveway (2018), backyard French drain (2022), sump pump and new sprinkler controller (2025); Cedar privacy fence around the whole property (2021) and gutter guards where the trees are (2025) Interior Features: Double glass-paneled front doors open to a slate-tiled porch, a tiled entry and the staircase. To one side is a formal living room with vaulted ceilings and new carpet (2023). At the back, the open family room has a Lennox gas fireplace with remote thermostat, wood-look ceramic tile (2018) and exposed beams, and it opens to a long dining area. The kitchen was remodeled with Ovation Custom Cabinetry knotty pine cabinets, Corian counters and sink, ceramic tile floor and a glass-front hutch. A reverse osmosis system feeds the refrigerator’s water and ice maker. All kitchen appliances stay: a Viking 6-burner gas cooktop, Amana wall oven, microwave, Whirlpool refrigerator, 2025 Bosch dishwasher and garbage disposal. The carpeted bedrooms (2023) have ceiling fans and new wood trim, and the primary suite fits a king bed and full dresser. The primary bath was redone in 2022 with an Onyx vanity and shower, and the upstairs hall bath was redone the same year. The main-floor half bath was remodeled in 2024 with custom maple cabinets and wainscoting. Outdoors A screened porch with a ceiling fan (2025) opens to a brick paver patio, power washed and sealed in 2026. New sealed stone steps lead to the garden. The backyard is fully fenced, with mature shade trees and rock landscaping. Basement One side is a painted rec or flex room with a sealed gray floor (2025), black-painted ceiling and LED accent lighting. The rest has built-in shelving and a workbench area. The shelving, workbench and safe stay with the home. Get your showing booked today!</p>
     </div>
@@ -201,8 +203,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -212,13 +214,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="1943 Rolling Hills Cir, Salina, KS, 67401">
-        <input type="hidden" name="message" value="I am interested in the property at 1943 Rolling Hills Cir, Salina, KS, 67401 (MLS# 681405). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 1943 Rolling Hills Cir, Salina, KS, 67401 (MLS# 681405). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
