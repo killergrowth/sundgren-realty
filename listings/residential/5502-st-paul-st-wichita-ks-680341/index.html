@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Morning coffee on the covered patio. Conversation around the kitchen island. Holiday dinners that linger long after the plates are cleared. The Ellington Plan by RJ Castle Custom Homes sets the scene for these everyday moments with warm, inviting spaces and the comfort of zero-step living. Situated on a corner lot in Watermarke, this thoughtfully designed home backs to a drainage easement, providing added separation from neighboring homes and a welcome sense of breathing room. Timeless architecture meets modern organic styling through earthy tones, natural stone, and cedar accents. A walkway leads to the covered front porch, offering a welcoming introduction to the warmth within. Inside, natural paint colors, stained wood cabinetry, and carefully chosen accents create an atmosphere that feels elegant and comfortably familiar. High vaulted ceilings unite the living room, kitchen, and dining area, giving the main living space an open, airy feel. Settle into the living room beside an electric fireplace framed by custom nickel-gap paneling and a wood mantel. Across the room, built-in cabinets with a quartz countertop and floating shelves offer space for favorite books, collected treasures, and the personal touches that make a house your home. The kitchen pairs cream-colored perimeter cabinets with a stained wood island, complemented by quartz countertops, a custom-built range hood, and a walk-in pantry. Whether you’re preparing a quiet dinner or setting out appetizers while friends gather nearby, everything feels connected. The spacious dining area welcomes everyday meals just as easily as an extended table for holiday celebrations or a spirited game night. Open the patio door to continue the evening outdoors, where a generous covered patio offers shade, room to relax, and zero-step access to the backyard. Your primary suite provides a restful retreat, with a spacious bedroom beneath vaulted, beamed ceilings. The private bath features a quartz-topped dual vanity, a low-curb tile shower, and a walk-in closet. Two additional spacious bedrooms—including one with its own walk-in closet—offer flexibility for guests, hobbies, or working from home. A conveniently placed full hall bath serves these rooms and remains within easy reach when entertaining. Thoughtful details simplify the daily routine, too. Arrive through the garage and leave bags and jackets at the custom-built drop zone, with a separate laundry room tucked discreetly nearby. Outside, the spacious yard’s finishing touches are included in the price: sod, a sprinkler system, and an irrigation well. Discover how beautifully ease and elegance can live together. Come experience the Ellington in Watermarke and imagine your next chapter with fewer barriers and more room to enjoy being home. Some information may be estimated and is not guaranteed. Please verify schools with USD 262.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="5502 St. Paul St, Wichita, KS, 67204">
-        <input type="hidden" name="message" value="I am interested in the property at 5502 St. Paul St, Wichita, KS, 67204 (MLS# 680341). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 5502 St. Paul St, Wichita, KS, 67204 (MLS# 680341). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
