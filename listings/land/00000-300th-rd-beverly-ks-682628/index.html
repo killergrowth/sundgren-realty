@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Land</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Land</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -123,7 +123,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Located in Lincoln County, Kansas, this approximately 480-acre property offers an attractive combination of native grass pasture, cultivated acreage, natural water features, and convenient access along Interstate 70. With rolling terrain, established grassland, and scattered ponds, this property offers opportunities for agricultural production, livestock grazing, and recreation. The aerial map shows a diverse property with a large portion of native grass and pasture, along with several areas of cultivated ground. Natural drainage areas, draws, and tree cover provide wildlife habitat and add to the property&#39;s recreational appeal. Multiple ponds offer additional water features for livestock and wildlife. One of the property&#39;s notable features is its location along the north side of Interstate 70, providing excellent highway frontage and convenient accessibility. Soil Information &amp; Productivity The USDA/NRCS soils report identifies 115.20 mapped acres with the following soil composition: Soil Type Acres Percentage Harney-Wells complex, 3–7% slopes 61.81 53.6% Harney silt loam, 1–3% slopes 39.43 34.2% Tobin silt loam, occasionally flooded 7.32 6.4% Geary-Lancaster complex, 5–10% slopes 3.79 3.3% Wells loam, 3–7% slopes 2.85 2.5% The mapped soils carry a weighted average NCCPI soybean rating of 67.4, indicating good overall soil productivity potential. The predominant soil types include Harney-Wells complex and Harney silt loam. These soils account for approximately 87.8% of the mapped acreage. The soil report shows predominantly Class IIe and IIIe soils, with smaller areas of Class IIw and IVe.</p>
     </div>
@@ -151,8 +153,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -162,13 +164,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="00000 300th Rd, Beverly, KS, 67423">
-        <input type="hidden" name="message" value="I am interested in the property at 00000 300th Rd, Beverly, KS, 67423 (MLS# 682628). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 00000 300th Rd, Beverly, KS, 67423 (MLS# 682628). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Located just east of Arkansas City near Silverdale in Cowley County, Kansas boasts this exceptional 200 +/- acre property that combines luxury country living with a proven history of producing trophy-class whitetail deer. Featuring a recently built 80’x50’ custom barndominium, diverse wildlife habitat, strategically established food plots, and outstanding recreational opportunities, this property offers a rare combination of high-end improvements and quality hunting ground. Whether you are a group of hunters looking to own a premier Kansas hunting lodge, seeking a year-round recreational retreat, or looking for a permanent residence with acreage, this property checks all the boxes. Situated atop the highest point of the property, the barndominium features ample amount of room of living space with 4 bedrooms, 4 bathrooms, and 1,500 large attached garage and storage space. The spacious open-concept floor plan showcases a beautiful vaulted wood-plank ceiling, dark stained wood accent walls, rustic corrugated metal accents, wood-look flooring, and custom lighting throughout. The impressive kitchen features an oversized island with granite countertops, custom cabinetry, butcher-block perimeter countertops, a floor-to-ceiling stone accent wall, floating wood shelves, stainless steel appliances, and a custom range hood. Beautifully finished bathrooms feature tiled walk-in showers, wood vanities, and stone countertops. The exterior boasts metal siding and roofing, natural timber porch posts, a 10-foot covered wraparound porch, a fenced backyard, and scenic views of the surrounding countryside. The hunting history and location are what truly separate this property from others. A 221-inch whitetail has been harvested off the property in the past, demonstrating the caliber of deer this immediate area is capable of producing. The property borders Camp Horizon, consisting of approximately 262 acres of non-hunted ground, and lies just half a mile from the Arkansas River corridor. This combination of neighboring sanctuary, established genetics and quality habitat creates an outstanding foundation for growing and holding mature Kansas whitetails. The acreage features an excellent blend of mature hardwood timber, native grasses, secluded openings, thick bedding cover, and significant elevation changes. The fertile bottom ground is lined with mature bur oak, red oak, white oak, and chinkapin oak trees, providing an abundant natural food source. A wet-weather creek currently holding water, two small ponds, and an established trail system complement the diverse habitat. Numerous natural funnels, pinch points, and travel corridors create excellent tree stand opportunities, while massive deer rubs throughout the property are evidence of its mature buck activity. The owners have already set in motion to log some of the timber off the property in January 2027, which will enhance the wildlife habitat by opening up the canopy and creating more browse. If the property goes under contract prior to that, the buyer would have the option to continue the logging or cancel. Approximately 16 acres of strategically established food plots are spread across four locations, including an impressive 8-acre destination food plot in the bottom ground and an additional 8 acres divided among three smaller plots. Previous plantings have included milo, soybeans, clover, and radishes, providing a diverse selection of food sources throughout the year. Additional openings offer opportunities to expand the existing food plot acreage. The property&#39;s layout, terrain, bedding areas, and access options allow multiple hunters to utilize the property simultaneously while accommodating varying wind directions. Properties combining this level of residential craftsmanship, established wildlife habitat, proven trophy whitetail history, and neighboring sanctuary are hard to find, making this a great opportunity to own a premier southern Kansas property.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="13500 304th, Arkansas City, KS, 67005">
-        <input type="hidden" name="message" value="I am interested in the property at 13500 304th, Arkansas City, KS, 67005 (MLS# 682428). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 13500 304th, Arkansas City, KS, 67005 (MLS# 682428). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

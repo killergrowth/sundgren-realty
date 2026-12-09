@@ -9800,7 +9800,7 @@
     "state": "KS",
     "lat": 37.69554817,
     "lng": -97.44028667,
-    "price": 630000,
+    "price": 595000,
     "beds": null,
     "baths": null,
     "sqft": "N/A or Lease",
@@ -9812,7 +9812,8 @@
     "isSundgren": false,
     "agentName": "Braden McCurdy",
     "agentPhone": "3166830612",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 630000
   },
   {
     "slug": "5200-103rd-st-s-st-peck-ks-670418",
@@ -20916,7 +20917,7 @@
     "state": "KS",
     "lat": 38.812299,
     "lng": -97.566595,
-    "price": 425000,
+    "price": 399000,
     "beds": 5,
     "baths": 3,
     "sqft": "3843",
@@ -20929,7 +20930,7 @@
     "agentName": "Jody Karlin",
     "agentPhone": "7852314617",
     "agentEmail": "",
-    "previousPrice": 435000
+    "previousPrice": 425000
   },
   {
     "slug": "6410-jade-ct-derby-ks-675203",
@@ -49374,7 +49375,7 @@
     "state": "KS",
     "lat": 37.61506501,
     "lng": -98.68631298,
-    "price": 280000,
+    "price": 270000,
     "beds": 5,
     "baths": 2,
     "sqft": "4380",
@@ -49386,7 +49387,8 @@
     "isSundgren": false,
     "agentName": "Robert Mitelhaus",
     "agentPhone": "6613737443",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 280000
   },
   {
     "slug": "7762-harvest-ln-wichita-ks-674964",
@@ -100451,7 +100453,7 @@
     "state": "KS",
     "lat": 37.610903,
     "lng": -96.025881,
-    "price": 70000,
+    "price": 50000,
     "beds": 2,
     "baths": 1,
     "sqft": "1056",
@@ -100464,7 +100466,7 @@
     "agentName": "Micaela Jacquemin",
     "agentPhone": "6205832916",
     "agentEmail": "",
-    "previousPrice": 100000
+    "previousPrice": 70000
   },
   {
     "slug": "1717-cypress-st-apt-412-st-wichita-ks-675209",

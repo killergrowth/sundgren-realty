@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Land</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Land</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -123,7 +123,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Located in the Southwest corner of Woodson County, just 3 miles east of Toronto, Kansas, along paved State Highway 105, this exceptional 234 +/- acre Flint Hills property offers an outstanding combination of productive native grass, year-round water, quality hunting, and beautiful potential building sites. With approximately 200 +/- acres of well-maintained native grass and 34 +/- acres of mature hardwood timber, this diverse tract is equally suited for cattle production, recreation, and a forever home. The native grass stand is in good condition, featuring Big and Little Bluestem, Switchgrass, Indian Grass, and Buffalo Grass. A solar-powered water well, numerous natural springs, that feed Negro Creek provide excellent water throughout the property, even during dry conditions livestock and wildlife will thrive on this property. Five-wire perimeter fencing is in above-average condition, with no current grazing lease in place. The hardwood creek bottoms are highlighted by massive Burr Oak, White Oak, Black Walnut, Maple, and Cottonwood trees, many producing abundant acorns and providing outstanding wildlife habitat. For the outdoorsman, this farm offers tremendous whitetail and turkey hunting potential. The property creates a natural sanctuary, with over 110 feet of elevation changes, 2 large creek draws, secluded pockets, established deer trails, rubs, scrapes, and excellent turkey habitat. Multiple pockets offer great opportunities for future food plots. Located in Kansas Deer Unit 12, the property also benefits from its proximity to the expansive Toronto Wildlife Area, encompassing more than 4,600 acres of public hunting and recreational ground featuring timber, native grasslands, agricultural fields, and marsh habitat. The adjoining public land provides additional opportunities for deer, turkey, waterfowl, and fishing year-round. Beyond the farm itself, the location is hard to beat. Toronto Lake and Cross Timbers State Park offer outstanding year-round recreation, including fishing, boating, hiking, biking, camping, and additional outdoor activities. Toronto lake itself is home to some of the best white bass, crappie and flat-head fishing in the region. Properties offering this level of diversity and proximity to Toronto Lake and the State Park with over 4,600 acres of public wildlife habitat, boating, hiking and camping are hard to find. Whether you&#39;re looking for a productive cattle operation, a private hunting retreat, or the perfect setting to build your forever home, this 234 +/- acre farm delivers an outstanding combination of grass land to expand your cattle operation, build your recreational dreams with breath-taking Flint Hill views. The property has highway frontage, power along the west boundary, a solar water well already in place, and several attractive build-site locations giving any buyer the opportunity to view the gently rolling Flint Hills landscape daily.</p>
     </div>
@@ -151,8 +153,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -162,13 +164,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="421 Deer Road, Toronto, KS, 66777">
-        <input type="hidden" name="message" value="I am interested in the property at 421 Deer Road, Toronto, KS, 66777 (MLS# 682038). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 421 Deer Road, Toronto, KS, 66777 (MLS# 682038). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

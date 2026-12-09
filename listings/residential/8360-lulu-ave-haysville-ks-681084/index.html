@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Welcome to 8360 S Lulu Ave — a spacious ranch offering nearly 2,700 finished square feet on a full acre in the Derby School District! With 3 bedrooms on the main level, a finished daylight basement, multiple living and recreation spaces, and a huge fully fenced backyard, this home offers the kind of space and flexibility that can be difficult to find. The main level features an open, comfortable layout centered around a gas-start wood-burning fireplace and large windows overlooking the backyard. The kitchen offers granite countertops, an updated backsplash, convenient pull-out cabinetry, built-in pot and pan storage, and a dishwasher replaced in 2022. A handy under-cabinet jar opener is one more thoughtful touch, while the nearby main-floor laundry adds everyday functionality. The spacious primary suite includes two walk-in closets and a private bath with dual sinks, tub/shower combination and separate water closet. Two additional main-level bedrooms and a full hall bath complete the main floor. Downstairs, the finished basement dramatically expands the living space with a large family room, an additional bedroom with walk-in closet, full bathroom with walk-in shower, and a large recreation room with French doors. An additional finished room with two closets provides even more flexibility for a home office, gym, hobby room, playroom or media space, while a separate utility/storage area provides additional storage. Outside, enjoy an expansive fully fenced one-acre yard with room to entertain, garden, play or simply spread out. The covered front porch adds welcoming curb appeal, and there is no HOA. Major improvements include a roof replaced in 2025 and a two-stage HVAC system replaced in 2022. The home also features a new solar energy system in 2024, dishwasher replaced in 2022, select replacement windows, updated sump pump and prior well and septic/lateral improvements. We also love the instant hot water heater. Solar panels were installed in 2024 and have made a significant difference in the home’s electric bills. Before solar: monthly Evergy bills shown were generally around $95–$190, averaging roughly $120–$125/month. After solar: monthly Evergy bills shown were generally around $10–$55, averaging roughly $25–$30/month. That’s an approximate 75%+ reduction in the monthly Evergy bill based on the seller’s before-and-after billing history. At the current asking price, seller will pay off the remaining solar loan balance at closing, allowing the new owner to enjoy the solar system without assuming the existing financing. All of this with Derby schools, easy access to the Kansas Turnpike, and convenient access to Derby, Haysville and south Wichita. If you&#39;ve been looking for more space inside and out without giving up convenience, 8360 S Lulu deserves a look.</p>
     </div>
@@ -217,8 +219,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -228,13 +230,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="8360 Lulu AVE, Haysville, KS, 67060">
-        <input type="hidden" name="message" value="I am interested in the property at 8360 Lulu AVE, Haysville, KS, 67060 (MLS# 681084). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 8360 Lulu AVE, Haysville, KS, 67060 (MLS# 681084). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
