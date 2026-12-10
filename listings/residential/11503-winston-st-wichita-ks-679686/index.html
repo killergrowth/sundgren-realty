@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Skip the wait, the punch list, and the upgrade tab. Completed just 3 years ago and barely lived in, this 6 bed, 4 bath, and 4,000 sqft Brookfield residence delivers new-construction condition with every finishing touch already in place, and a level of refinement that is hard to find at any price. A house like this was made for gathering. Your guests will arrive at a covered front porch that’s spacious enough for a patio set for those spontaneous conversations with the neighbors, or for enjoying a solo cup of coffee on a crisp Fall morning. Inside through the foyer, soaring ceilings, modern light fixtures, and top-tier flooring quickly set the mood. The 17&#39;x16&#39; living room draws everyone toward a floor-to-ceiling stone mantle with gas fireplace, flanked by built-in shelving and covered by a stunning coffered ceiling. The chef&#39;s kitchen anchors it all: premium appliances (still wearing their new-appliance stickers, by the way), a drop-in gas range, 2 ovens (one of which has an air-frying feature), granite countertops, a 92”x45” island with counter-height seating, and a giant walk-in pantry cleverly disguised with tall cabinet doors. Barreled ceilings crown the kitchen and dining room, while custom motorized Roman shades will shift the light from brunch to dinner at the push of a button (installed in the living, dining &amp; primary suite windows). The primary suite, found just off of the kitchen, is a true owners retreat. With coffered ceilings, and an ensuite bathroom that is nearly as spacious as the primary bedroom itself, the owners might find themselves spending much of their downtime here. The upstairs split bedroom format is counterbalanced by two 12’x11’ bedrooms and a large full bathroom (with premium finishes). Downstairs, a 45&#39;x20&#39; family room and a huge wet bar, with its own dishwasher and under-counter refrigerator, provide endless opportunities for keeping your guests entertained, and also for relaxing with the family once everyone leaves. Down here you’ll also find 3 large bedrooms, another full bathroom (with premium finishes), a 10’x6.7’ Bonus Room, and a generously sized storage / utility room (with Radon System already installed). Outside, this home is just as well-equipped as it is inside: a walkout covered patio below, and an 18&#39;x10.5&#39; covered deck above provide plenty of room to take the entertainment outdoors. And speaking of outside, your nearly 1/2 acre lawn (on a corner lot &amp; across from the pool), with premium fencing, will stay nice and green thanks to the irrigation well &amp; sprinkler system already installed. Making our way back to the front, the 3.5-car oversized garage means that there is plenty of space for multiple vehicles, lawn equipment and more storage. Back inside, the daily entry of the family through the garage is made convenient with a large mudroom (equipped with built-in shelving and hooks for hanging jackets and backpacks), a generously-sized laundry room (with utility sink, and washer &amp; dryer which will remain), and a customized half-bath. Located in Northeast Wichita&#39;s Brookfield subdivision, served by Circle Schools (USD 375), and mere minutes from Top Golf, Stryker Sports Complex, Total Wine, Whole Foods and plenty of unique dining options, this is the house you would have designed for yourself, without the months of waiting to live in it. So why wait any longer? Come tour 11503 E Winston and make it yours.</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="11503 Winston St, Wichita, KS, 67226">
-        <input type="hidden" name="message" value="I am interested in the property at 11503 Winston St, Wichita, KS, 67226 (MLS# 679686). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 11503 Winston St, Wichita, KS, 67226 (MLS# 679686). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
