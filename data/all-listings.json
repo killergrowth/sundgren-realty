@@ -11866,7 +11866,7 @@
     "state": "KS",
     "lat": 37.701428,
     "lng": -97.193437,
-    "price": 565000,
+    "price": 550000,
     "beds": 4,
     "baths": 3,
     "sqft": "4289",
@@ -11879,7 +11879,7 @@
     "agentName": "Steve Myers",
     "agentPhone": "3163304318",
     "agentEmail": "",
-    "previousPrice": 575000
+    "previousPrice": 565000
   },
   {
     "slug": "1101-park-glen-st-clearwater-ks-673550",
@@ -13564,7 +13564,7 @@
     "state": "KS",
     "lat": 37.661375,
     "lng": -97.117502,
-    "price": 539500,
+    "price": 529000,
     "beds": 4,
     "baths": 4,
     "sqft": "3794",
@@ -13577,7 +13577,7 @@
     "agentName": "Jarod C Gillenwater",
     "agentPhone": "3165501970",
     "agentEmail": "",
-    "previousPrice": 540000
+    "previousPrice": 539500
   },
   {
     "slug": "4462-grey-meadows-maize-ks-664679",
@@ -14121,7 +14121,7 @@
     "state": "KS",
     "lat": 37.490549,
     "lng": -97.230829,
-    "price": 509000,
+    "price": 485000,
     "beds": 5,
     "baths": 5,
     "sqft": "3930",
@@ -14134,7 +14134,7 @@
     "agentName": "Kirk Short",
     "agentPhone": "3163714668",
     "agentEmail": "",
-    "previousPrice": 529000
+    "previousPrice": 509000
   },
   {
     "slug": "9658-cedar-lane-maize-ks-664682",
@@ -14284,7 +14284,7 @@
     "state": "KS",
     "lat": 37.725063,
     "lng": -97.231388,
-    "price": 495000,
+    "price": 475000,
     "beds": 4,
     "baths": 5,
     "sqft": "3922",
@@ -14297,7 +14297,7 @@
     "agentName": "Leslie Wessel",
     "agentPhone": "3164614375",
     "agentEmail": "",
-    "previousPrice": 525000
+    "previousPrice": 495000
   },
   {
     "slug": "2420-dellrose-st-wichita-ks-677039",
@@ -48031,7 +48031,7 @@
     "state": "KS",
     "lat": 37.212239,
     "lng": -97.004436,
-    "price": 285000,
+    "price": 265000,
     "beds": 4,
     "baths": 2,
     "sqft": "1923",
@@ -48043,7 +48043,8 @@
     "isSundgren": false,
     "agentName": "Natasha Anderson",
     "agentPhone": "3164614135",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 285000
   },
   {
     "slug": "7700-13th-st-n-unit-6-st-wichita-ks-675759",
@@ -67848,7 +67849,7 @@
     "state": "KS",
     "lat": 37.658492,
     "lng": -97.362256,
-    "price": 195000,
+    "price": 185000,
     "beds": 3,
     "baths": 2,
     "sqft": "1244",
@@ -67861,7 +67862,7 @@
     "agentName": "Jordan Hoefler",
     "agentPhone": "3162599333",
     "agentEmail": "",
-    "previousPrice": 199900
+    "previousPrice": 195000
   },
   {
     "slug": "2614-executive-way-wichita-ks-678421",
@@ -75089,7 +75090,7 @@
     "state": "KS",
     "lat": 37.68087698,
     "lng": -96.97862895,
-    "price": 177000,
+    "price": 176000,
     "beds": 2,
     "baths": 1,
     "sqft": "1080",
@@ -75102,7 +75103,7 @@
     "agentName": "Steve Myers",
     "agentPhone": "3163304318",
     "agentEmail": "",
-    "previousPrice": 184000
+    "previousPrice": 177000
   },
   {
     "slug": "2928-denene-st-wichita-ks-677304",
@@ -91638,7 +91639,7 @@
     "state": "KS",
     "lat": 37.66648,
     "lng": -97.340962,
-    "price": 124900,
+    "price": 119900,
     "beds": 3,
     "baths": 2,
     "sqft": "1560",
@@ -91651,7 +91652,7 @@
     "agentName": "Taylor Lock",
     "agentPhone": "3168679041",
     "agentEmail": "",
-    "previousPrice": 134500
+    "previousPrice": 124900
   },
   {
     "slug": "2726-spruce-st-wichita-ks-676436",
@@ -102745,7 +102746,7 @@
     "state": "KS",
     "lat": 37.316265,
     "lng": -96.756157,
-    "price": 90000,
+    "price": 95000,
     "beds": 3,
     "baths": 2,
     "sqft": "1863",
