@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-10T09:13:48.552Z",
+  "lastFetch": "2026-12-11T05:26:05.037Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3010,9 +3010,10 @@
     },
     "173582": {
       "slug": "14547-sw-210th-st-rose-hill-ks-67133-3-bed-2-bath-home-60-x-173582",
-      "status": "accepting_bids",
+      "status": "complete",
       "name": "14547 SW 210th St, Rose Hill KS 67133 – 3 Bed 2 Bath Home & 60′ x 45′ Shop",
-      "generated": "2026-11-09T22:00:16.055Z"
+      "generated": "2026-11-09T22:00:16.055Z",
+      "updated": "2026-12-11T05:26:06.426Z"
     },
     "173950": {
       "slug": "54-acres-pasture-trees-pond-tillable-near-whitewater-butler-173950",
