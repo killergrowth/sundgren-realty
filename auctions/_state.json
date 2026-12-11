@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-11T05:26:05.037Z",
+  "lastFetch": "2026-12-11T22:57:53.991Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3012,8 +3012,7 @@
       "slug": "14547-sw-210th-st-rose-hill-ks-67133-3-bed-2-bath-home-60-x-173582",
       "status": "complete",
       "name": "14547 SW 210th St, Rose Hill KS 67133 – 3 Bed 2 Bath Home & 60′ x 45′ Shop",
-      "generated": "2026-11-09T22:00:16.055Z",
-      "updated": "2026-12-11T05:26:06.426Z"
+      "generated": "2026-11-09T22:00:16.055Z"
     },
     "173950": {
       "slug": "54-acres-pasture-trees-pond-tillable-near-whitewater-butler-173950",
@@ -3029,9 +3028,10 @@
     },
     "174446": {
       "slug": "multiproperty-auction-3-homes-for-sale-in-el-dorado-kansas-174446",
-      "status": "pending",
+      "status": "accepting_bids",
       "name": "Multi-Property Auction: 3 Homes For Sale in El Dorado Kansas",
-      "generated": "2026-11-21T18:46:54.982Z"
+      "generated": "2026-11-21T18:46:54.982Z",
+      "updated": "2026-12-11T22:57:55.201Z"
     },
     "174608": {
       "slug": "the-hess-collection-auction-3-174608",
