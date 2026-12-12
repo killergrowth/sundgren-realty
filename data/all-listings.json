@@ -124130,7 +124130,7 @@
     "state": "KS",
     "lat": 38.24524,
     "lng": -96.92371811,
-    "price": 20000,
+    "price": 10000,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -124143,7 +124143,7 @@
     "agentName": "Cynthia Thompson",
     "agentPhone": "3167271107",
     "agentEmail": "",
-    "previousPrice": 28000
+    "previousPrice": 20000
   },
   {
     "slug": "00000-7th-st-florence-ks-676606",
@@ -124154,7 +124154,7 @@
     "state": "KS",
     "lat": 38.244222,
     "lng": -96.92537,
-    "price": 20000,
+    "price": 10000,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -124167,7 +124167,7 @@
     "agentName": "Cynthia Thompson",
     "agentPhone": "3167271107",
     "agentEmail": "",
-    "previousPrice": 28000
+    "previousPrice": 20000
   },
   {
     "slug": "1180-countrywalk-st-rose-hill-ks-593039",
