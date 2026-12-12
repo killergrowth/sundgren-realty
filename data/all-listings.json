@@ -46983,7 +46983,7 @@
     "state": "KS",
     "lat": 37.77662921,
     "lng": -97.23314323,
-    "price": 259900,
+    "price": 279900,
     "beds": 4,
     "baths": 2,
     "sqft": "1599",
@@ -46995,8 +46995,7 @@
     "isSundgren": false,
     "agentName": "Basem Krichati",
     "agentPhone": "3165160139",
-    "agentEmail": "",
-    "previousPrice": 274900
+    "agentEmail": ""
   },
   {
     "slug": "8980-forbes-cir-bel-aire-ks-674862",
@@ -49634,7 +49633,7 @@
     "state": "KS",
     "lat": 37.229485,
     "lng": -96.978519,
-    "price": 275000,
+    "price": 270000,
     "beds": 3,
     "baths": 2,
     "sqft": "1776",
@@ -49647,7 +49646,7 @@
     "agentName": "Sunni Goentzel",
     "agentPhone": "3162170217",
     "agentEmail": "",
-    "previousPrice": 279900
+    "previousPrice": 275000
   },
   {
     "slug": "4109-danbury-st-bel-aire-ks-673647",
@@ -54287,7 +54286,7 @@
     "state": "KS",
     "lat": 37.74155,
     "lng": -97.424983,
-    "price": 255000,
+    "price": 249900,
     "beds": 2,
     "baths": 2,
     "sqft": "1342",
@@ -54300,7 +54299,7 @@
     "agentName": "Dawn R Wade",
     "agentPhone": "3168061060",
     "agentEmail": "",
-    "previousPrice": 264900
+    "previousPrice": 255000
   },
   {
     "slug": "1831-denise-marie-st-wichita-ks-675371",
@@ -82554,7 +82553,7 @@
     "state": "KS",
     "lat": 37.660909,
     "lng": -97.293888,
-    "price": 159900,
+    "price": 158900,
     "beds": 3,
     "baths": 2,
     "sqft": "1485",
@@ -82567,7 +82566,7 @@
     "agentName": "Kevin Sechrist",
     "agentPhone": "6206800388",
     "agentEmail": "",
-    "previousPrice": 164900
+    "previousPrice": 159900
   },
   {
     "slug": "801-lightner-dr-wichita-ks-676261",
