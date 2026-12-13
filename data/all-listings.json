@@ -8121,7 +8121,7 @@
     "state": "KS",
     "lat": 37.12431533,
     "lng": -97.75901919,
-    "price": 649900,
+    "price": 599900,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -8134,7 +8134,7 @@
     "agentName": "Joseph C Hall",
     "agentPhone": "6204402919",
     "agentEmail": "",
-    "previousPrice": 699900
+    "previousPrice": 649900
   },
   {
     "slug": "26631-51st-rd-arkansas-city-ks-677934",
@@ -14863,7 +14863,7 @@
     "state": "KS",
     "lat": 37.580033,
     "lng": -97.256981,
-    "price": 489000,
+    "price": 479900,
     "beds": 5,
     "baths": 4,
     "sqft": "4169",
@@ -14876,7 +14876,7 @@
     "agentName": "Shana McCain",
     "agentPhone": "3163124000",
     "agentEmail": "",
-    "previousPrice": 499900
+    "previousPrice": 489000
   },
   {
     "slug": "16108-sheriac-st-wichita-ks-671515",
@@ -24222,7 +24222,7 @@
     "state": "KS",
     "lat": 37.68958,
     "lng": -97.145612,
-    "price": 384900,
+    "price": 384400,
     "beds": 5,
     "baths": 3,
     "sqft": "3424",
@@ -24235,7 +24235,7 @@
     "agentName": "Tara Maxwell",
     "agentPhone": "3162586878",
     "agentEmail": "",
-    "previousPrice": 394900
+    "previousPrice": 384900
   },
   {
     "slug": "5758-edwards-st-wichita-ks-675273",
@@ -26588,7 +26588,7 @@
     "state": "KS",
     "lat": 37.12318614,
     "lng": -97.76179438,
-    "price": 364000,
+    "price": 309900,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -26601,7 +26601,7 @@
     "agentName": "Joseph C Hall",
     "agentPhone": "6204402919",
     "agentEmail": "",
-    "previousPrice": 389000
+    "previousPrice": 364000
   },
   {
     "slug": "616-gatewood-ln-andover-ks-677209",
@@ -41061,7 +41061,7 @@
     "state": "KS",
     "lat": 37.12022052,
     "lng": -97.76099329,
-    "price": 300000,
+    "price": 289900,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -41074,7 +41074,7 @@
     "agentName": "Joseph C Hall",
     "agentPhone": "6204402919",
     "agentEmail": "",
-    "previousPrice": 319900
+    "previousPrice": 300000
   },
   {
     "slug": "220224-harry-st-wichita-ks-667211",
@@ -49958,7 +49958,7 @@
     "state": "KS",
     "lat": 37.733001,
     "lng": -97.277061,
-    "price": 269000,
+    "price": 265000,
     "beds": 4,
     "baths": 2,
     "sqft": "2176",
@@ -49971,7 +49971,7 @@
     "agentName": "Chi M McKanlam",
     "agentPhone": "3168062859",
     "agentEmail": "",
-    "previousPrice": 279000
+    "previousPrice": 269000
   },
   {
     "slug": "102-lochinvar-st-wichita-ks-674324",
@@ -99061,7 +99061,7 @@
     "state": "KS",
     "lat": 37.711951,
     "lng": -97.331507,
-    "price": 100000,
+    "price": 110000,
     "beds": 2,
     "baths": 1,
     "sqft": "704",
@@ -99073,8 +99073,7 @@
     "isSundgren": false,
     "agentName": "Kevin Warner",
     "agentPhone": "3167372114",
-    "agentEmail": "",
-    "previousPrice": 110000
+    "agentEmail": ""
   },
   {
     "slug": "1018-main-st-wichita-ks-669991",

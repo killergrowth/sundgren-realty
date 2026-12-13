@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>You want to walk into your backyard and go fishing. You don&#39;t want a cookie cutter home design or aesthetic. Welcome home to 3 Timothy in Goddard, Kansas! This amazing home is one you have to come see. It sits on just over half an acre with a treed lot and beautiful view of the lake. The first thing you will notice is the grotto style covered front porch with arched windows and a cozy sitting area. Go through the double doors and you are greeted with a 2 story fireplace and windows! This is what a great room is supposed to look like! Soaring ceilings with lots of detail, light, and texture. The great room also offers amazing views of the water from the deck that extends almost the full length of the main floor. The open dining area leads to the kitchen, offering plenty of storage and counter space and ready for you to cook up a storm with double ovens. The large built in restaurant style booth will fit the whole family and is perfect for a quick breakfast or cozy dinner. Upstairs you will find two large bedrooms, and a huge master suite. The master offers a private balcony with views of the lake, walk in closet, and a baby blue tub long enough for the tallest person to enjoy a soak. You can also access a walkway overlooking the great room! Follow it around to access the balcony on the front of the house, and take the stairs back down to the great room. The walkout/viewout basement has an enormous rec room and wood burning fireplace, and the largest bar! Hand built by the seller, it is made for entertaining and you are sure to make some great memories here! The basement offers two more bedrooms, another full bath, large laundry area, and a 24X24 unfinished safe room/storage area. Let&#39;s talk about the detached oversized 2 car shop for a second! Its ready for all of your hobby or side hustle needs with 220 and 110 and exhaust fans! The backyard is your own personal paradise. The walkout basement leads to a covered patio, firepit, water feature, and of course the lake! There is even a shed to store all the fishing rods and outdoor toys. Plan extra time to tour this one- there is so much to see! Call Denise for more info or to schedule your private tour today!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="3 Timothy Dr, Goddard, KS, 67052">
-        <input type="hidden" name="message" value="I am interested in the property at 3 Timothy Dr, Goddard, KS, 67052 (MLS# 675805). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 3 Timothy Dr, Goddard, KS, 67052 (MLS# 675805). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
