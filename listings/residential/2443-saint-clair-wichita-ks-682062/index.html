@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -128,7 +128,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>THIS PROPERTY IS BEING OFFERED IN A MULTI-PROPERTY AUCTION VIA LIVE STREAM WITH REAL TIME BIDDING, AUCTION BEGINS AT 10:00 AM ON DECEMBER 12TH, 2026. ONLINE BIDDING IS AVAILABLE THROUGH SELLER AGENT’S WEBSITE Property is selling with clear title at closing and no back taxes. Property previews available. 26-UNIT MULTIFAMILY INVESTMENT PROPERTY 7 Buildings | 26 Residential Units | $278,880 Current Gross Annual Rental Income An exceptional opportunity to acquire a 26-unit multifamily rental property on 1.75± Acres. just Southeast of Pawnee and Meridian! This investment property consists of seven separate buildings, including six quadplex townhome buildings and one duplex townhome building. All 26 units feature spacious three-bedroom floor plans with either 1.5 or 2 bathrooms, providing desirable living space for tenants. The property currently has 23 of its 26 units occupied, representing approximately 88.5% occupancy and providing an established rental income stream from day one. Three additional units are available to lease, creating an opportunity for an investor to increase occupancy and rental revenue. Rents currently range from $725/mo (Long Term Tenant) to $1,250/mo. Currently leasing at $1,215+/unit. Full rent roll in the Property Information Packet. FINANCIAL OVERVIEW Current Total Monthly Rental Income: $23,240 Current Gross Annual Rental Income: $278,880 Total Residential Units: 26 Currently Occupied: 23 Currently Vacant: 3With three vacant units rented at $1,215/unit, gross income would be $26,885/Mo - $322,620/Yr Rent roll &amp; 2025 Profit &amp; Loss Statement available in Property Information Packet Seller utilizes 1-year lease and converts to month-to-month after 1-year. Any unit occupied in excess of 1-year is currently month-to-month. Occupancy Rate: Approximately 88.5% Many leases include Section 8 subsidy. Maximum Section 8 payment per unit is $1,215.00/mo. Tenants Pay: Gas, Electric &amp; Water Seller Pays: Trash-approx $1,400 mo, mowing-approx $1,100 per applicable months &amp; snow removal as necessary. PROPERTY CONFIGURATION Six quadplex townhome buildings (24 units) One duplex townhome building (2 units) Covered Parking Carports All units have same floor plan and consist of 1,088 SF per Cubi Casa floor plan measurements provided in Property Information Packet 26 total residential rental units Three-bedroom split-level units throughout (13) two bathroom units &amp; (13) one and a half bathroom units PROPERTY AMENITIES &amp; FEATURES Separate entrances for every unit Individual utility meters Off-street parking Covered parking available with 1 carport spaces per unit Spacious townhome layout with basements Appliances provided in all unitsRefrigerator Oven Dishwasher Microwave W/D Hookups in all units CH/CA in all units All AC units replaced approximately 2022 Many renovated units to include: Paints, Flooring, Appliances, Counters, Fixtures/Hardware, Etc. With the exception of 3 long term tenant units, all units have had some degree of remodeling, per Seller. 13 Units have converted half bathroom into full 2nd bathroom Many units have updated hot water tanks during current ownership. This property offers an investor the opportunity to acquire a substantial multifamily portfolio with established occupancy, existing rental income, and additional value-add potential. County Records for the finished living area do not reflect the entire finished living space. The total finished living area provided is measured and approximate. *SEE TERMS OF SALE</p>
     </div>
@@ -189,8 +191,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -200,13 +202,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="2443 Saint Clair, Wichita, KS, 67217">
-        <input type="hidden" name="message" value="I am interested in the property at 2443 Saint Clair, Wichita, KS, 67217 (MLS# 682062). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 2443 Saint Clair, Wichita, KS, 67217 (MLS# 682062). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

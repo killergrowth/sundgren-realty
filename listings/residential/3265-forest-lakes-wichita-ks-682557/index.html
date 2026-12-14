@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Beautiful, meticulously crafted home located in the Maize school district. This home uniquely appeals to all car-enthusiasts with its massive 4+ bay garage area that features a drive through tandem bay and ceilings high enough to accomodate a lift! In addition there is a work sink &amp; tons of shelving and workbench space and oversized garage doors that can accomodate your biggest pickup. Yes, of course it&#39;s all fully heated &amp; airconditioned! As for the home itself, you have to see it to believe it. Its many wonderful features including: a well landscaped Corner lot with a lake view, a screened in back deck, walk out basement, and a great room style floor plan with a stone fireplace, and beautiful wood floors. You&#39;re going to love the many extras the contractor built into this home such as durable stone &amp; Hardy-board exterior with 6 inch walls &amp; extra insulation, high quality Pella windows, interior doors are over-sized 3-0 wide, electrical whole house ground-fault, even the stone fireplace was carefully handcrafted by an experienced mason. This is a durable, meticulously built and cared-for home--just the Christmas gift you&#39;ve been waiting to give yourself.</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="3265 Forest Lakes, Wichita, KS, 67205">
-        <input type="hidden" name="message" value="I am interested in the property at 3265 Forest Lakes, Wichita, KS, 67205 (MLS# 682557). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 3265 Forest Lakes, Wichita, KS, 67205 (MLS# 682557). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

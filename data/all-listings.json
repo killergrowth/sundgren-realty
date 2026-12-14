@@ -44756,7 +44756,7 @@
     "state": "KS",
     "lat": 37.660221,
     "lng": -97.20125499,
-    "price": 297500,
+    "price": 285000,
     "beds": 3,
     "baths": 2,
     "sqft": "1261",
@@ -44768,7 +44768,8 @@
     "isSundgren": false,
     "agentName": "Genevieve Childs",
     "agentPhone": "3163048890",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 297500
   },
   {
     "slug": "939-forestview-st-wichita-ks-678040",
@@ -69156,7 +69157,7 @@
     "state": "KS",
     "lat": 37.662314,
     "lng": -97.302235,
-    "price": 190000,
+    "price": 175000,
     "beds": 4,
     "baths": 2,
     "sqft": "1586",
@@ -69169,7 +69170,7 @@
     "agentName": "LeAnna Beat",
     "agentPhone": "3162141121",
     "agentEmail": "",
-    "previousPrice": 200000
+    "previousPrice": 190000
   },
   {
     "slug": "8206-levitt-dr-wichita-ks-677720",
