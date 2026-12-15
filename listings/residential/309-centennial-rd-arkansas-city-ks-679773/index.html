@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Hands down one of the largest, most impressive, and truly one-of-a-kind properties you will find in Cowley County! Situated on 3.12 beautiful acres with mature trees, more than 20 pecan trees, and a golf course just down the road, this incredible home offers over 7,300 square feet of finished living space while combining peaceful country living with the convenience of being just minutes from town. Completely move-in ready, this home has been thoughtfully updated and meticulously maintained. From the moment you arrive, you will be impressed by the freshly painted exterior, stately covered front porch, immaculate landscaping, and the sheer presence of this remarkable property. Inside, you will find fresh interior paint, new carpeting, updated light fixtures, multiple living and entertaining spaces, and a primary suite unlike anything else on the market. The main level features a spacious living room, large private office, formal dining room, and an oversized kitchen designed for both everyday living and entertaining. The chef-inspired kitchen offers granite countertops, stainless steel appliances, gas range, beverage cooler, walk-in pantry, eating bar, and a large center island with plenty of prep and gathering space. The primary suite is an absolute showstopper, offering an expansive bedroom, private sitting area, private balcony, dual walk-in closets, and a beautifully updated en-suite bath. The bathroom features a marble-tiled walk-in shower, separate soaking tub, dual vanities with granite countertops, private water closet, and direct access to another private balcony overlooking the property. The walkout lower level is made for entertaining and showcases incredible views of the backyard and pool area. This level includes two additional bedrooms, a huge family room, pool table area, and a bonus room that would make an excellent home gym, theater, hobby room, or additional recreational space. The upper level offers even more flexibility with a third living area and additional bonus rooms that could easily become guest quarters, office space, bedrooms, or a completely separate living area. With room to add a kitchenette and dedicated bathroom, this space offers excellent potential for a mother-in-law suite, private apartment, or short-term rental setup. Step outside and discover what can only be described as an entertainer’s dream and your own private backyard resort. A brand-new Trex deck overlooks the Marseille swimming pool, installed in 2019, creating the perfect setting for summer gatherings, weekend entertaining, or simply relaxing at home. Surrounded by newer concrete, mature landscaping, and the privacy of more than three acres, this outdoor space truly feels like a getaway without ever leaving home. The newest addition to the property is an impressive 50&#39; x 30&#39; shop featuring 16-foot doors, electricity, water, and a concrete floor—perfect for RVs, boats, equipment, hobbies, a workshop, or additional storage. A detached garage provides even more convenient space for lawn equipment and pool supplies. The attached three-car garage is equally impressive, featuring freshly polished concrete floors, brand-new cabinetry, and an exceptionally clean, finished appearance. Additional major updates include a recently installed Class 4 impact-resistant roof, newer windows, and guttering. With more than 7,300 square feet, 3.12 acres, a private pool, oversized shop, multiple living spaces, and a backyard that feels like your own personal resort, this property offers a combination of space, amenities, privacy, and versatility that is incredibly difficult to duplicate. Schedule your private showing today and experience one of Cowley County’s most unique residential properties for yourself.</p>
     </div>
@@ -213,8 +215,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -224,13 +226,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="309 Centennial Rd, Arkansas City, KS, 67005">
-        <input type="hidden" name="message" value="I am interested in the property at 309 Centennial Rd, Arkansas City, KS, 67005 (MLS# 679773). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 309 Centennial Rd, Arkansas City, KS, 67005 (MLS# 679773). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

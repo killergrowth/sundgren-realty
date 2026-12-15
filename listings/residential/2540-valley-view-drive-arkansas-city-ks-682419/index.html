@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Some homes simply take your breath away. This is one of them. Welcome to 2540 Valley View Drive, where the views are extraordinary, the remodeling is impressive, and just when you think you&#39;ve found your favorite feature, another one gives you a reason to change your mind. Perched above the surrounding landscape, this remarkable home captures miles of picturesque scenery from virtually every level. Morning brings spectacular sunrises, evenings deliver unforgettable sunsets, and even the finished basement offers a front-row seat to the beauty outside. It&#39;s a view you&#39;ll never get tired of, and one that&#39;s nearly impossible to appreciate until you&#39;re standing here experiencing it for yourself. Of course, there&#39;s considerably more to love than the view. The heart of this extensively remodeled home is a show-stopping 30&#39; x 13&#39; kitchen that could easily hold its own on an HGTV renovation reveal. Custom cabinetry, built-in double ovens, an oversized prep island, and a spacious dining bar create a kitchen that&#39;s as impressive in appearance as it is in function. Add an impressive lineup of upgraded appliances, including a built-in ice machine and trash compactor, and you&#39;ll find that even the most enthusiastic home chef has everything they need. There&#39;s also room for a full-size dining table, giving you the perfect spot for everyday meals without having to use the formal dining area. Fair warning: once you see this kitchen, your current one may never look the same. Head upstairs, and you&#39;ll discover a primary suite that takes relaxation to another level. The oversized bedroom is lined with windows that bring those incredible views right into your personal retreat. Imagine waking up to a spectacular sunrise without ever leaving bed. Need room for your wardrobe? The enormous 17&#39; x 6&#39; walk-in closet has you covered, with space that rivals some New York City apartments. The private bath features dual sinks, a separate shower, and the ultimate finishing touch: a deep-well soaking tub. Close the door, draw a bath, and let the rest of the world wait. This is what having a retreat of your own should feel like. Think you&#39;ve seen everything? Not quite. The finished basement delivers yet another perspective on those incredible views, along with a 13&#39; x 23&#39; family room that&#39;s ready for movie nights, game days, or simply unwinding at the end of the day. The television and sound bar stay with the property, and an additional dedicated office space and half bath make this level as practical as it is inviting. The extras haven&#39;t been overlooked, either. Enjoy whole-house surround sound, a central vacuum system, an alarm system, new guttering, and a new roof featuring high-impact shingles. It&#39;s a home where the details have received just as much attention as the big-ticket features. Outside, the living space continues. A newly surfaced composite deck provides the perfect vantage point for taking in the scenery, while the adjoining patio is ready for grilling, entertaining, and making the most of beautiful Kansas evenings. The 2025 pool and surrounding deck are seamlessly incorporated into the landscape, creating a backyard retreat you&#39;ll look forward to enjoying all summer long. Invisible dog fencing in both the front and backyards offers added peace of mind for pet owners, while still allowing you to enjoy the surrounding natural beauty and occasional wildlife visitors. And here&#39;s another pleasant surprise: despite its elevated, scenic setting, you&#39;re still within walking distance of dining, shopping, churches, and a public golf course. Remarkable views. Extensive remodeling. Exceptional spaces. Homes like this don&#39;t come along every day, and it&#39;s difficult to appreciate everything this three-bedroom, four-bathroom (two full baths, two half-baths) has to offer until you experience it firsthand. Schedule your private showing today!</p>
     </div>
@@ -201,8 +203,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -212,13 +214,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="2540 Valley View Drive, Arkansas City, KS, 67005">
-        <input type="hidden" name="message" value="I am interested in the property at 2540 Valley View Drive, Arkansas City, KS, 67005 (MLS# 682419). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 2540 Valley View Drive, Arkansas City, KS, 67005 (MLS# 682419). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

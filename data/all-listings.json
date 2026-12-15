@@ -18777,7 +18777,7 @@
     "state": "KS",
     "lat": 37.765573,
     "lng": -97.454319,
-    "price": 445000,
+    "price": 435000,
     "beds": 5,
     "baths": 3,
     "sqft": "2484",
@@ -18790,7 +18790,7 @@
     "agentName": "Carol Phipps",
     "agentPhone": "3166481199",
     "agentEmail": "",
-    "previousPrice": 457805
+    "previousPrice": 445000
   },
   {
     "slug": "4997-emerald-ct-maize-ks-665673",
@@ -26127,7 +26127,7 @@
     "state": "KS",
     "lat": 37.693694,
     "lng": -97.491579,
-    "price": 394900,
+    "price": 399900,
     "beds": 4,
     "baths": 3,
     "sqft": "2150",
@@ -35933,7 +35933,7 @@
     "state": "KS",
     "lat": 37.78348436,
     "lng": -97.23111942,
-    "price": 345000,
+    "price": 335000,
     "beds": 3,
     "baths": 3,
     "sqft": "1603",
@@ -35945,7 +35945,8 @@
     "isSundgren": false,
     "agentName": "Judy Bias",
     "agentPhone": "3166193734",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 345000
   },
   {
     "slug": "5941-lago-cir-augusta-ks-674913",
@@ -97158,7 +97159,7 @@
     "state": "KS",
     "lat": 37.071632,
     "lng": -97.048015,
-    "price": 119900,
+    "price": 114900,
     "beds": 4,
     "baths": 2,
     "sqft": "2021",
@@ -97170,7 +97171,8 @@
     "isSundgren": false,
     "agentName": "Jose Esparza-Moreno",
     "agentPhone": "6203330716",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 119900
   },
   {
     "slug": "1516-ann-st-winfield-ks-674328",
@@ -98455,7 +98457,7 @@
     "state": "KS",
     "lat": 37.081592,
     "lng": -97.048915,
-    "price": 114900,
+    "price": 109000,
     "beds": 3,
     "baths": 2,
     "sqft": "1633",
@@ -98467,7 +98469,8 @@
     "isSundgren": false,
     "agentName": "Bonnie L Niles",
     "agentPhone": "6204417592",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 114900
   },
   {
     "slug": "1219-midland-ave-salina-ks-675331",
@@ -99876,7 +99879,7 @@
     "state": "KS",
     "lat": 38.040305,
     "lng": -97.346355,
-    "price": 105000,
+    "price": 95000,
     "beds": 5,
     "baths": 1,
     "sqft": "1798",
@@ -99888,7 +99891,8 @@
     "isSundgren": false,
     "agentName": "Alex Carbajal",
     "agentPhone": "3162889142",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 105000
   },
   {
     "slug": "615-custer-st-wichita-ks-674433",
