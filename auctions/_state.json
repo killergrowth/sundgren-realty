@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-16T16:47:43.811Z",
+  "lastFetch": "2026-12-16T23:49:23.565Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3034,9 +3034,10 @@
     },
     "174608": {
       "slug": "the-hess-collection-auction-3-174608",
-      "status": "accepting_bids",
+      "status": "complete",
       "name": "The Hess Collection Auction #3 ",
-      "generated": "2026-11-25T03:58:21.925Z"
+      "generated": "2026-11-25T03:58:21.925Z",
+      "updated": "2026-12-16T23:49:23.842Z"
     },
     "174693": {
       "slug": "scaffolding-quality-tools-implements-antiques-more-live-auct-174693",
