@@ -73,13 +73,13 @@
       </button>
       <button class="sg-mosaic-thumb" data-idx="3" aria-label="View photo 4" type="button">
         <img src="https://cdn.repliers.io/southcentralkansas/IMG-682629_39a60f24257cc08eef0cc0f2f2d572c3eaa013b38016e4ad11e81700337ce2b8.jpg" alt="Property photo 4" loading="lazy">
-        <div class="sg-mosaic-more" aria-hidden="true">+3 more</div>
+        <div class="sg-mosaic-more" aria-hidden="true">+16 more</div>
       </button>
       </div>
     </div>
     <div class="sg-gallery-bar">
       <button class="sg-gallery-all-btn" id="sg-view-all" type="button">
-        <i class="fas fa-images"></i> View all 7 photos
+        <i class="fas fa-images"></i> View all 20 photos
       </button>
     </div>
   </section>
@@ -94,7 +94,7 @@
 
   <script>
   (function(){
-    var srcs = ["https://cdn.repliers.io/southcentralkansas/IMG-682629_2106238fcfe26e5ada67f9008f4c032c3ebf7d32d35babe28ad082ceca0a327f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_526f3c3c39182dd452b6c4ca9a00c8eafeab76127013ff84f96f83982948f7cb.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_ecf32b55521f007d83b9bf7f9d23bbcfa5709f2142bee4376194b2318880465f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_39a60f24257cc08eef0cc0f2f2d572c3eaa013b38016e4ad11e81700337ce2b8.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_4a16e6aaa0d2e26fa8d2b2a3a72719fdf6e59a2c9ff6c95ec881b9d45149019f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_0f5280cf7bd1c3e877a9149c8bbd815988daf258bc5f9cf3d732443b5196be54.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_5ce706a4f00c47bde3adb4691f5073727cb3b6fbe86b3c0da4b43ceaf5f8bdea.jpg"];
+    var srcs = ["https://cdn.repliers.io/southcentralkansas/IMG-682629_2106238fcfe26e5ada67f9008f4c032c3ebf7d32d35babe28ad082ceca0a327f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_526f3c3c39182dd452b6c4ca9a00c8eafeab76127013ff84f96f83982948f7cb.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_ecf32b55521f007d83b9bf7f9d23bbcfa5709f2142bee4376194b2318880465f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_39a60f24257cc08eef0cc0f2f2d572c3eaa013b38016e4ad11e81700337ce2b8.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_4a16e6aaa0d2e26fa8d2b2a3a72719fdf6e59a2c9ff6c95ec881b9d45149019f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_0f5280cf7bd1c3e877a9149c8bbd815988daf258bc5f9cf3d732443b5196be54.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_5ce706a4f00c47bde3adb4691f5073727cb3b6fbe86b3c0da4b43ceaf5f8bdea.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_48b2eba932941b42462764b37baee40ef95dac44a015e4f50b5cb2b8fca9b261.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_05fd1cd08512cf80b3023129545cab6cc4efab75e9d6a5d32a7179e62e5de440.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_a36c7c4b8a2cba8fa2a672e72b0aaee11c3038c0b4a5ff1ac724a74ab9ff7e96.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_d6ba49219a21bd91c5e01547681f2bff3245733b3c5abc195e06d728a4fa89f7.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_45f125c9cbaadac2fc68c0326b35c206064cd017cac0bddfb980b08668502652.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_dcc504ffb1f4f073415a46f1d5053730013aa9ca1112150b11c7f3789b3fc053.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_90abbd01ee68d472d32e1f6448a9e2bb22cb79fceb192eea8abf14e0a1eb86ae.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_6d548809a3c152b0e9998ccb689d1e2c20ffa9cffd52e55a4b26c4ed4fc6b4b2.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_70e457c844e7da7bc7a1202bf091b46770f44fffad2b71ea13a048f95704da0a.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_dfd6cd2485cce66629e3104ba5fad1c95196719973419e546586f9ca03366281.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_ad0dc14fda86f509d18fca29bd8247e1a86631c28d45243700a6d2800e30535f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_39c5df54f86e663aa90369e8a59ed5860cbfc26d4b541f2fc34c201a15dc5740.jpg","https://cdn.repliers.io/southcentralkansas/IMG-682629_e3c82aaf42d990e293b4c31076e8a216233cbc6b713c3d6287373f278a70d1db.jpg"];
     var lb = document.getElementById('sg-lightbox');
     var lbImg = document.getElementById('sg-lightbox-img');
     var lbCtr = document.getElementById('sg-lightbox-counter');
