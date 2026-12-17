@@ -89420,7 +89420,7 @@
     "state": "KS",
     "lat": 37.702384,
     "lng": -97.40993,
-    "price": 141000,
+    "price": 139500,
     "beds": 1,
     "baths": 2,
     "sqft": "1248",
@@ -89432,7 +89432,8 @@
     "isSundgren": false,
     "agentName": "Cathy Torres",
     "agentPhone": "3166405999",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 141000
   },
   {
     "slug": "24700-stonebottom-ct-goddard-ks-666108",
