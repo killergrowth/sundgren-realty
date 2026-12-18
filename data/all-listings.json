@@ -14817,7 +14817,7 @@
     "state": "KS",
     "lat": 37.740939,
     "lng": -97.480389,
-    "price": 519500,
+    "price": 499900,
     "beds": 5,
     "baths": 3,
     "sqft": "2905",
@@ -14829,7 +14829,8 @@
     "isSundgren": false,
     "agentName": "Mary Boswell",
     "agentPhone": "3167376342",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 519500
   },
   {
     "slug": "1615-obsidian-st-wichita-ks-675446",
