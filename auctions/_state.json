@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-18T21:40:10.355Z",
+  "lastFetch": "2026-12-19T04:11:14.858Z",
   "auctions": {
     "24096": {
       "slug": "test-auction-24096",
@@ -3030,8 +3030,7 @@
       "slug": "multiproperty-auction-3-homes-for-sale-in-el-dorado-kansas-174446",
       "status": "complete",
       "name": "Multi-Property Auction: 3 Homes For Sale in El Dorado Kansas",
-      "generated": "2026-11-21T18:46:54.982Z",
-      "updated": "2026-12-18T21:40:10.356Z"
+      "generated": "2026-11-21T18:46:54.982Z"
     },
     "174608": {
       "slug": "the-hess-collection-auction-3-174608",
