@@ -1985,7 +1985,7 @@
     "state": "KS",
     "lat": 37.75135898,
     "lng": -97.43723703,
-    "price": 2870000,
+    "price": 2720000,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -1997,7 +1997,8 @@
     "isSundgren": false,
     "agentName": "Shannon Gaskill",
     "agentPhone": "3162002136",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 2870000
   },
   {
     "slug": "5501-bressler-dr-park-city-ks-671193",
@@ -14677,7 +14678,7 @@
     "state": "KS",
     "lat": 37.696291,
     "lng": -97.157124,
-    "price": 515000,
+    "price": 505000,
     "beds": 4,
     "baths": 3,
     "sqft": "3110",
@@ -14690,7 +14691,7 @@
     "agentName": "Josh Roy",
     "agentPhone": "3166656799",
     "agentEmail": "",
-    "previousPrice": 520000
+    "previousPrice": 515000
   },
   {
     "slug": "3227-grey-meadow-wichita-ks-677930",

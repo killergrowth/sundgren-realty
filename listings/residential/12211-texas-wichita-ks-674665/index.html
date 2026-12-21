@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Welcome to 12211 W. Texas St. in West Wichita, where thoughtful design, quality finishes, and exceptional amenities come together. Located within the Goddard Eisenhower School District, this beautifully maintained home offers the perfect blend of comfort, functionality, and lifestyle. From the moment you arrive, you&#39;ll appreciate the stunning curb appeal, mature trees, beautiful landscaping, and inviting covered front porch. An irrigation well and smart sprinkler system make maintaining this outdoor oasis a breeze. Step inside to discover abundant natural light, neutral finishes, updated lighting, custom blackout window treatments, and an open-concept floor plan designed for everyday living and entertaining. Multiple living spaces, formal and informal dining areas, and beautiful built-ins offer exceptional flexibility. The kitchen is truly the heart of the home! Two oversized islands with quartz countertops provide ample prep space and barstool seating, while soft-close cabinetry, custom drawer organizers, and thoughtful storage solutions offer exceptional functionality. Highlights include GE appliances with double ovens, a stand mixer lift, appliance garages, built-in bookshelves, and a refrigerator with a built-in Keurig coffee maker! The spacious walk-in pantry features automatic lighting, pull-out drawers, and abundant shelving. Retreat to the luxurious primary suite featuring private access to the covered deck, blackout blinds, elegant sconces, and beautiful built-ins. The spa-like en suite bathroom offers dual vanities, a dedicated makeup counter, soaking tub, separate walk-in shower, and abundant storage. The expansive walk-in closet even features a convenient laundry chute! The main floor also includes an additional bedroom and full bathroom, offering flexibility for guests or a home office. Downstairs, the beautifully refreshed view-out/walkout basement was designed for entertaining. Enjoy a wet bar, dedicated media room, cozy brick gas fireplace, exceptional TV/media setup, two spacious bedrooms, a large guest bathroom, two storage rooms, and a functional laundry room complete with two washer and dryer sets and a folding counter. Following the exceptional Wichita-area rainfall in June 2026, landscaping mulch obstructed the exterior walkout patio drain, resulting in water entering the lower level. The sellers temporarily removed the home from the market for professional water remediation and restoration. The result is a beautifully refreshed lower level with updated finishes. Documentation and receipts are available for buyer review. Enjoy peaceful outdoor living on the covered deck, sunken walkout patio, and spacious paver patio. The sunshade, fan, and mounted outdoor TV remain. The fully fenced backyard features sidewalk access through the gate and established garden beds with tomatoes, strawberries, peppers, basil, herbs, and more. Car enthusiasts and hobbyists will appreciate the oversized three-car garage with dedicated workshop space, extensive built-in storage, and kayak or bicycle lifts. Additional highlights include a high-efficiency HVAC system with humidifier installed in 2018, SimpliSafe security system and Orbi internet boosters that remain with the home, and countless thoughtful features that make everyday living easier. Neighborhood amenities include a swimming pool, clubhouse, lakes, and walking paths. Enjoy nearby dining at Maple Street Pizza Company and Twelve Restaurant &amp; Bar, along with convenient access to Auburn Hills Golf Course, Rolling Hills Country Club, Meadows Park, Buffalo Park, Pawnee Prairie Park, New Market Square, Kellogg, and Wichita&#39;s airport. Professionally cleaned, beautifully refreshed, and truly move-in ready, this exceptional home is ready for its next chapter. Come experience everything 12211 W. Texas St. has to offer!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="12211 Texas, Wichita, KS, 67235">
-        <input type="hidden" name="message" value="I am interested in the property at 12211 Texas, Wichita, KS, 67235 (MLS# 674665). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 12211 Texas, Wichita, KS, 67235 (MLS# 674665). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
