@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Country living on BLACKTOP! Listen for the calls of wild turkeys and the whistle of quail in your own front yard! Welcome to 8459 S Kansas Rd in Sedgwick, where approximately 5 acres surrounded by trees set the scene for this incredible property. Custom built by Quintin Moeder with no detail spared, this 5 bedroom, 3.5 bath home features a main floor office, finished walkout basement, 3 car garage and a 60x30 heated shop with its own bathroom! A vaulted ceiling spans the living room and kitchen, while large windows frame views of the Kansas countryside. Gather around the kitchen island or cozy up by the propane fireplace with custom built-ins. Just off the living room, the main floor office features 10’ ceilings and hardwood floors. The kitchen features custom cabinetry, granite countertops, a stone tile backsplash in a subway pattern, coffee bar, accent lighting and a Blanco 50/50 undermount sink with oil-rubbed bronze fixtures. Appliances include a GE Profile smooth top range with warming zone, dishwasher with stainless steel tub, convection wall oven, microwave and three-drawer refrigerator. Wait until you see the massive walk-in pantry, complete with a butler’s ledge and outlets for small appliances! A bay of windows surrounds the dining room, where sliding doors open to the covered deck. The split bedroom plan offers a private primary suite with a tray ceiling, countryside views and direct access to the covered deck. The ensuite bath features separate vanities, a 6’ tub, walk-in shower, private water closet, linen closet and a large walk-in closet with custom built-ins and three tiers of hanging space. Two additional bedrooms share a hall bath with granite countertops, tile flooring and a transom window above the tub. Just inside the garage entry, you’ll find a custom drop zone and utility room with a half bath, deep wash sink, folding area, hanging space and extra storage. Large view-out windows fill the walkout basement with natural light. The rec room features a built-in entertainment center, dimmable LED lighting and a wet bar with abundant cabinetry, stainless farmhouse sink, disposal and space for a refrigerator. One of the two downstairs bedrooms includes a built-in vanity. The full bath offers a custom tiled walk-in shower with a built-in niche, quartz countertops, custom cabinetry, accent lighting and heated exhaust fan. Calling all crafters! The dedicated craft room features custom JSI cabinetry with soft-close dovetail drawers, ceiling fan, Bluetooth speaker and outlets every 8 feet. There’s even a concrete safe room with a steel door! The insulated 3 car garage features finished floors, shelving, heavy-duty Chamberlain openers and a second set of laundry hookups. The garage washer and dryer stay! Extras include 3/4” oak hardwood floors, Cyclo Vac central vacuum on both levels with a kitchen sweep inlet, built-in security system, IdeaTek fiber-optic internet and whole-house audio with Bluetooth basement speakers. Additional features include high-efficiency HVAC, reverse osmosis system, copper plumbing manifold with additional ports, a new 50-gallon Rheem water heater and concrete siding freshly painted with Sherwin-Williams Emerald paint. Now let’s talk about that SHOP! The insulated 60x30 building features 10x10 overhead doors with LiftMaster openers, front and rear steel entry doors, 100-amp electrical service, a Shelter wood or coal-burning heating system with overhead ductwork, ceiling fans, surround sound, overhead TV connections, tankless water heater, stainless double-basin wash sink and insulated bathroom. The 12x24 chicken coop features insulated walls, a brooding area, 28 nesting boxes and an outdoor run. There’s also a 10x20 concrete dog run with a custom insulated doghouse. Bring your animals, your hobbies and your love for the great outdoors! If you’ve been waiting for a little more land, a little more privacy and a little less gravel, this is your sign! Don’t just dream it... OWN it.</p>
     </div>
@@ -217,8 +219,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -228,13 +230,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="8459 Kansas, Sedgwick, KS, 67135">
-        <input type="hidden" name="message" value="I am interested in the property at 8459 Kansas, Sedgwick, KS, 67135 (MLS# 682976). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 8459 Kansas, Sedgwick, KS, 67135 (MLS# 682976). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
