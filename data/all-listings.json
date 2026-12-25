@@ -43508,7 +43508,7 @@
     "state": "KS",
     "lat": 37.824146,
     "lng": -96.853108,
-    "price": 290000,
+    "price": 280000,
     "beds": null,
     "baths": null,
     "sqft": "3,001 - 5,000",
@@ -43521,7 +43521,7 @@
     "agentName": "Brittany Schowalter",
     "agentPhone": "3162535350",
     "agentEmail": "",
-    "previousPrice": 300000
+    "previousPrice": 290000
   },
   {
     "slug": "12029-cornelison-ct-wichita-ks-675910",
