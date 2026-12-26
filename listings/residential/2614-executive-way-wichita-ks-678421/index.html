@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Stunning condo with incredible views overlooking Tallgrass Golf Course! This exceptional condo combines incredible golf course views, a dramatic open floor plan, and extensive updates to create a truly move-in ready property. A raised-panel entry door with a round-top window welcomes you into the spacious tiled foyer with a convenient coat closet. Step into the expansive living room featuring a dramatic two-story vaulted ceiling with skylight and remote-controlled shade, corner fireplace with gas logs, patio doors leading to the deck, and an open-railed stairway with an overlook from the loft above. Open to the living room is a large dining area where you&#39;ll enjoy beautiful golf course views through impressive floor-to-ceiling triple windows. The completely updated kitchen makes cooking a breeze with upgraded KraftMaid cabinetry, two upper and lower lazy Susans, granite countertops, a pass-through to the living room, GE appliances, recessed lighting, and LVT flooring. The spacious main-floor primary bedroom is highlighted by a soaring 14-foot vaulted ceiling, bay windows, and walk-in closet. The updated bath boasts an impressive 7-foot tile shower with built-in seat and shelving, a 6-foot quartz-top vanity with wood-trimmed mirror, linen cabinet, and tile flooring. Upstairs, you&#39;ll find a large second bedroom overlooking the golf course with an oversized closet. The sharp loft provides additional living space with an open-railed overlook to the living room, ceiling fan, and double windows offering even more golf course views. The hall bath features a quartz-top vanity with wood-trimmed mirror, tub with tiled shower surround, tile flooring, and a convenient laundry area. Just off the bath are the mechanical area and a separate storage area. Outdoor living is another highlight! Relax on the deck while watching the golfers go by and taking in the beautiful views of Tallgrass Golf Course. The east-facing deck is especially enjoyable during the summer, with the building providing welcome shade from the hot afternoon sun. You will be hard-pressed to find a more move-in ready condo with this combination of extensive updates, dramatic living spaces, and incredible golf course views. Don&#39;t miss this one!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="2614 Executive Way, Wichita, KS, 67226">
-        <input type="hidden" name="message" value="I am interested in the property at 2614 Executive Way, Wichita, KS, 67226 (MLS# 678421). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 2614 Executive Way, Wichita, KS, 67226 (MLS# 678421). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
