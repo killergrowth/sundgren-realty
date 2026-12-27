@@ -130412,7 +130412,7 @@
     "state": "KS",
     "lat": 37.7491521,
     "lng": -97.48869995,
-    "price": 3150,
+    "price": 2995,
     "beds": 3,
     "baths": 2,
     "sqft": "1336",
@@ -130424,7 +130424,8 @@
     "isSundgren": false,
     "agentName": "Bree Russell",
     "agentPhone": "3165167417",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 3150
   },
   {
     "slug": "2800-rock-rd-wichita-ks-674588",
