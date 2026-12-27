@@ -109,11 +109,6 @@
       <div class="stat-val">$235,000</div>
       <div class="stat-label">List Price</div>
     </div>
-    <div class="stat-cell">
-      <i class="fas fa-expand-arrows-alt"></i>
-      <div class="stat-val">1.00 ac</div>
-      <div class="stat-label">Lot Size</div>
-    </div>
   </div>
 
         <div style="margin-top:32px;">
@@ -135,9 +130,9 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script>
     (function(){
-      var map = L.map('sg-map',{scrollWheelZoom:false}).setView([37.648198,-97.11889097],15);
+      var map = L.map('sg-map',{scrollWheelZoom:false}).setView([37.648198,-97.118891],15);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:19}).addTo(map);
-      L.marker([37.648198,-97.11889097]).addTo(map).bindPopup('1219 Flint Hills National Pkwy, Andover, KS 67002').openPopup();
+      L.marker([37.648198,-97.118891]).addTo(map).bindPopup('1219 Flint Hills National Pkwy, Andover, KS 67002').openPopup();
     })();
     </script>
   </div>

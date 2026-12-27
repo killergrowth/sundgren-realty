@@ -28477,7 +28477,7 @@
     "state": "KS",
     "lat": 37.650525,
     "lng": -97.216076,
-    "price": 376000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -28489,7 +28489,8 @@
     "isSundgren": false,
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 376000
   },
   {
     "slug": "1060710609-conifer-st-wichita-ks-675529",
@@ -28500,7 +28501,7 @@
     "state": "KS",
     "lat": 37.650521,
     "lng": -97.215759,
-    "price": 376000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -28512,7 +28513,8 @@
     "isSundgren": false,
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 376000
   },
   {
     "slug": "10601310615-conifer-st-wichita-ks-675528",
@@ -28523,7 +28525,7 @@
     "state": "KS",
     "lat": 37.650525,
     "lng": -97.216076,
-    "price": 368000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -28536,7 +28538,7 @@
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
     "agentEmail": "",
-    "previousPrice": 372000
+    "previousPrice": 368000
   },
   {
     "slug": "1061410616-conifer-st-wichita-ks-675526",
@@ -28547,7 +28549,7 @@
     "state": "KS",
     "lat": 37.650886,
     "lng": -97.215301,
-    "price": 376000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -28559,7 +28561,8 @@
     "isSundgren": false,
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 376000
   },
   {
     "slug": "1060210604-conifer-st-wichita-ks-675530",
@@ -28570,7 +28573,7 @@
     "state": "KS",
     "lat": 37.650895,
     "lng": -97.215841,
-    "price": 376000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -28582,7 +28585,8 @@
     "isSundgren": false,
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 376000
   },
   {
     "slug": "724-nighthawk-ct-andover-ks-665461",
@@ -29816,7 +29820,7 @@
     "state": "KS",
     "lat": 37.650912,
     "lng": -97.216156,
-    "price": 368000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -29829,7 +29833,7 @@
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
     "agentEmail": "",
-    "previousPrice": 373000
+    "previousPrice": 368000
   },
   {
     "slug": "1040810410-conifer-st-wichita-ks-675523",
@@ -29840,7 +29844,7 @@
     "state": "KS",
     "lat": 37.651278,
     "lng": -97.215972,
-    "price": 368000,
+    "price": 365000,
     "beds": null,
     "baths": null,
     "sqft": "2682",
@@ -29853,7 +29857,7 @@
     "agentName": "Jemmima Wanjau",
     "agentPhone": "3169931351",
     "agentEmail": "",
-    "previousPrice": 373000
+    "previousPrice": 368000
   },
   {
     "slug": "2941-bunker-hill-ct-wichita-ks-666718",
