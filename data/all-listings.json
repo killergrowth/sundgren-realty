@@ -94782,7 +94782,7 @@
     "state": "KS",
     "lat": 37.696834,
     "lng": -97.378917,
-    "price": 125000,
+    "price": 120000,
     "beds": 2,
     "baths": 1,
     "sqft": "709",
@@ -94794,7 +94794,8 @@
     "isSundgren": false,
     "agentName": "Jeremiah Wood",
     "agentPhone": "6204330109",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 125000
   },
   {
     "slug": "350-clark-ave-augusta-ks-676605",
