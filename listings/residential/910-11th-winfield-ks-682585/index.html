@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>One of the TOP 10 coolest houses in Winfield is officially FOR SALE! This totally remodeled home sits on four city lots, centrally located and close to everything! Dr. Gibson built this home with so much funky architecture, personality and creativity. It truly is one of a kind! The Point has been used as an Airbnb. From wedding parties and family reunions to golf tournaments, Southwestern College events and families gathering to celebrate the lives of loved ones, so many special memories have been made within these walls. This special property will make family a home to enjoy! 4 bedrooms &amp; 2 bathrooms 2,761 square feet FOUR city lots Three bedrooms on the lower level Upstairs primary suite with the closet of your DREAMS! Incredible, one-of-a-kind architecture Whether you’re looking for an extraordinary place to call home or an opportunity to continue its story as an Airbnb, this property is anything but ordinary! If you’ve ever driven by this unique home and wondered what it looks like inside, now is your chance! Homes with this much character, space and architectural personality don’t come along often in Winfield. Don’t just save this listing and think about it — get inside and experience it for yourself! Know someone who loves unique homes or has been dreaming of owning an Airbnb? TAG THEM, SHARE this post or send it directly to them! Contact me to schedule your private showing. Let’s find the next owners of this incredible Winfield gem!</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="910 11th, Winfield, KS, 67156">
-        <input type="hidden" name="message" value="I am interested in the property at 910 11th, Winfield, KS, 67156 (MLS# 682585). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 910 11th, Winfield, KS, 67156 (MLS# 682585). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

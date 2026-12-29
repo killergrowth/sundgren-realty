@@ -21762,7 +21762,7 @@
     "state": "KS",
     "lat": 38.839999,
     "lng": -97.607641,
-    "price": 410000,
+    "price": 395000,
     "beds": null,
     "baths": null,
     "sqft": "10,001 - 20,000",
@@ -21775,7 +21775,7 @@
     "agentName": "Todd Welsh",
     "agentPhone": "7858205900",
     "agentEmail": "",
-    "previousPrice": 425000
+    "previousPrice": 410000
   },
   {
     "slug": "36-melody-ln-wellington-ks-670263",
@@ -86422,7 +86422,7 @@
     "state": "KS",
     "lat": 38.053954,
     "lng": -97.320838,
-    "price": 150000,
+    "price": 145000,
     "beds": 3,
     "baths": 2,
     "sqft": "1846",
@@ -86434,7 +86434,8 @@
     "isSundgren": false,
     "agentName": "Arlan R Newell",
     "agentPhone": "3162841973",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 150000
   },
   {
     "slug": "901-4th-st-ellsworth-ks-674183",
