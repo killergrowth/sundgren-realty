@@ -158,15 +158,11 @@
     <div class="feat-grid">
     <div class="feat-cell">
       <i class="fas fa-fire"></i>
-      <div><span class="mlabel">Heating</span>Forced Air, Natural Gas</div>
+      <div><span class="mlabel">Heating</span>Natural Gas, Forced Air</div>
     </div>
     <div class="feat-cell">
       <i class="fas fa-snowflake"></i>
       <div><span class="mlabel">Cooling</span>Ceiling Fan(s), Central Air, Electric</div>
-    </div>
-    <div class="feat-cell">
-      <i class="fas fa-border-all"></i>
-      <div><span class="mlabel">Flooring</span>Smoke Detector(s)</div>
     </div>
     <div class="feat-cell">
       <i class="fas fa-home"></i>
@@ -195,9 +191,9 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script>
     (function(){
-      var map = L.map('sg-map',{scrollWheelZoom:false}).setView([37.823034,-97.366548],15);
+      var map = L.map('sg-map',{scrollWheelZoom:false}).setView([37.82302,-97.366543],15);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:19}).addTo(map);
-      L.marker([37.823034,-97.366548]).addTo(map).bindPopup('506 Harper St, Valley Center, KS 67147').openPopup();
+      L.marker([37.82302,-97.366543]).addTo(map).bindPopup('506 Harper St, Valley Center, KS 67147').openPopup();
     })();
     </script>
   </div>
