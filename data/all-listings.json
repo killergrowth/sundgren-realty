@@ -3625,7 +3625,7 @@
     "state": "KS",
     "lat": 37.527121,
     "lng": -97.06275,
-    "price": 1250000,
+    "price": 1199500,
     "beds": 5,
     "baths": 4,
     "sqft": "3524",
@@ -3637,7 +3637,8 @@
     "isSundgren": false,
     "agentName": "Gary Benjamin",
     "agentPhone": "3162079112",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 1250000
   },
   {
     "slug": "1929-burning-tree-ct-wichita-ks-676165",
@@ -20153,7 +20154,7 @@
     "state": "KS",
     "lat": 37.693232,
     "lng": -96.984611,
-    "price": 445000,
+    "price": 429000,
     "beds": 3,
     "baths": 3,
     "sqft": "3090",
@@ -20165,7 +20166,8 @@
     "isSundgren": false,
     "agentName": "Terry Alley",
     "agentPhone": "3166516781",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 445000
   },
   {
     "slug": "8018-palmetto-st-wichita-ks-676054",
@@ -25341,7 +25343,7 @@
     "state": "KS",
     "lat": 37.778028,
     "lng": -97.369322,
-    "price": 380000,
+    "price": 370000,
     "beds": 3,
     "baths": 2,
     "sqft": "2674",
@@ -25354,7 +25356,7 @@
     "agentName": "John Kumar",
     "agentPhone": "3166651555",
     "agentEmail": "",
-    "previousPrice": 395000
+    "previousPrice": 380000
   },
   {
     "slug": "3554-tyler-ct-wichita-ks-667792",
@@ -25734,7 +25736,7 @@
     "state": "KS",
     "lat": 37.678484,
     "lng": -97.169851,
-    "price": 392500,
+    "price": 380000,
     "beds": 3,
     "baths": 3,
     "sqft": "3066",
@@ -25746,7 +25748,8 @@
     "isSundgren": false,
     "agentName": "Nicole Graszl",
     "agentPhone": "3166445137",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 392500
   },
   {
     "slug": "404-samantha-ct-mulvane-ks-677852",
@@ -25901,7 +25904,7 @@
     "state": "KS",
     "lat": 37.73836879,
     "lng": -97.38816017,
-    "price": 390000,
+    "price": 375000,
     "beds": null,
     "baths": null,
     "sqft": "2752",
@@ -25913,7 +25916,8 @@
     "isSundgren": false,
     "agentName": "Lindsey Pfeifer",
     "agentPhone": "3162852999",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 390000
   },
   {
     "slug": "3004-3006-westridge-dr-wichita-ks-668004",
@@ -26685,7 +26689,7 @@
     "state": "KS",
     "lat": 37.74180185,
     "lng": -97.48081861,
-    "price": 370000,
+    "price": 360000,
     "beds": null,
     "baths": null,
     "sqft": "2316",
@@ -26698,7 +26702,7 @@
     "agentName": "Danielle Keenan",
     "agentPhone": "3162102025",
     "agentEmail": "",
-    "previousPrice": 385000
+    "previousPrice": 370000
   },
   {
     "slug": "2924-denene-st-wichita-ks-676991",
@@ -66234,7 +66238,7 @@
     "state": "KS",
     "lat": 37.710011,
     "lng": -97.342275,
-    "price": 215000,
+    "price": 212000,
     "beds": 3,
     "baths": 2,
     "sqft": "2272",
@@ -66246,7 +66250,8 @@
     "isSundgren": false,
     "agentName": "Bobbie Lane",
     "agentPhone": "3169900697",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 215000
   },
   {
     "slug": "6430-longmont-st-park-city-ks-676531",
@@ -69400,7 +69405,7 @@
     "state": "KS",
     "lat": 37.738988,
     "lng": -97.386537,
-    "price": 200000,
+    "price": 189900,
     "beds": 4,
     "baths": 2,
     "sqft": "1376",
@@ -69412,7 +69417,8 @@
     "isSundgren": false,
     "agentName": "Lindsey Pfeifer",
     "agentPhone": "3162852999",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 200000
   },
   {
     "slug": "3004-westridge-dr-wichita-ks-668040",
@@ -69492,7 +69498,7 @@
     "state": "KS",
     "lat": 37.738407,
     "lng": -97.38823,
-    "price": 200000,
+    "price": 189900,
     "beds": 4,
     "baths": 2,
     "sqft": "1376",
@@ -69504,7 +69510,8 @@
     "isSundgren": false,
     "agentName": "Lindsey Pfeifer",
     "agentPhone": "3162852999",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 200000
   },
   {
     "slug": "3749-longleaf-st-wichita-ks-668049",
@@ -69515,7 +69522,7 @@
     "state": "KS",
     "lat": 37.738412,
     "lng": -97.388144,
-    "price": 200000,
+    "price": 189900,
     "beds": 4,
     "baths": 2,
     "sqft": "1376",
@@ -69527,7 +69534,8 @@
     "isSundgren": false,
     "agentName": "Lindsey Pfeifer",
     "agentPhone": "3162852999",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 200000
   },
   {
     "slug": "905-8th-st-harper-ks-659611",
@@ -70231,7 +70239,7 @@
     "state": "KS",
     "lat": 37.508038,
     "lng": -97.508319,
-    "price": 199900,
+    "price": 194900,
     "beds": 3,
     "baths": 2,
     "sqft": "1900",
@@ -70243,7 +70251,8 @@
     "isSundgren": false,
     "agentName": "Pamela Chyba",
     "agentPhone": "8554564945",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 199900
   },
   {
     "slug": "1035-georgie-ave-derby-ks-670751",
@@ -73041,7 +73050,7 @@
     "state": "KS",
     "lat": 37.711159,
     "lng": -97.349646,
-    "price": 179900,
+    "price": 174900,
     "beds": 2,
     "baths": 2,
     "sqft": "1592",
@@ -73054,7 +73063,7 @@
     "agentName": "Hattie Foster",
     "agentPhone": "3163050577",
     "agentEmail": "",
-    "previousPrice": 185900
+    "previousPrice": 179900
   },
   {
     "slug": "3153-cranberry-st-wichita-ks-675794",
@@ -105282,7 +105291,7 @@
     "state": "KS",
     "lat": 37.56547,
     "lng": -97.316436,
-    "price": 80000,
+    "price": 75000,
     "beds": null,
     "baths": null,
     "sqft": null,
@@ -105294,7 +105303,8 @@
     "isSundgren": false,
     "agentName": "Alysia Stroupe",
     "agentPhone": "3166418767",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 80000
   },
   {
     "slug": "2912-kay-st-derby-ks-671124",
