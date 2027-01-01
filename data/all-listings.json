@@ -965,7 +965,7 @@
     "state": "KS",
     "lat": 37.821985,
     "lng": -96.28803,
-    "price": 70000,
+    "price": 65000,
     "beds": 4,
     "baths": 1,
     "sqft": "1690",
@@ -978,7 +978,7 @@
     "agentName": "Ashleigh Casper",
     "agentPhone": "6205839879",
     "agentEmail": "",
-    "previousPrice": 79900
+    "previousPrice": 70000
   },
   {
     "slug": "4774-maple-st-wichita-ks-635999",

@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Don&#39;t miss this one-of-a-kind barndominium on 10.4 acres just outside Cheney, Kansas, where a 2,700 square foot climate-controlled garage meets a 3,347 square foot custom-built home under one roof. The attached garage is fully finished with a 14-foot RV-ready door and a massive 10x18 oversized door, and runs on its own dedicated HVAC system. Built in 2024 with 2x8 exterior walls, cellulose insulation, and 96%+ efficiency HVAC throughout, this property was engineered to be as efficient and durable as it is impressive, and the massive upstairs loft makes it a home built for entertaining. Set back over 250 feet from the road, a long asphalt driveway leads to the side entry garage, offering plenty of privacy and space to spread out. Pulling up to the home, you&#39;ll appreciate the textured metal exterior, which offers better durability and energy efficiency than standard metal siding. A sidewalk leads around the side of the home to the covered front porch, which wraps around to the massive covered patio off the living room. Step inside to find a soaring vaulted living room with an open loft above, polished concrete floors, and a shiplap fireplace wall with a built-in electric fireplace and floating wood shelving on either side. A telescopic sliding glass door opens the entire wall to the covered back patio, blending indoor and outdoor living and filling the space with natural light. The home is zero entry throughout, so there are no steps coming in from the garage, porch, or patio, a small detail that makes a big difference day to day. The kitchen features stained cabinetry, white quartz countertops, and a textured tile backsplash running the full length of the counters. The island offers plenty of seating and prep space, and the stainless appliance package, including a built-in double oven, cooktop, and refrigerator, stays with the home. Just off the kitchen you&#39;ll find a walk-in pantry with butcher block counters and open shelving, along with a dedicated home office right next to it. The primary suite offers a peaceful retreat with a barn door leading into the private bathroom. Inside you&#39;ll find a dual sink vanity with granite countertops and a large walk-in tiled shower with a rain shower head, handheld sprayer, built-in niche, and bench seat. The bathroom opens into a spacious walk-in closet with built-in shelving and drawers, which connects directly into the laundry room. The laundry room includes butcher block counters and built-in cabinetry, opening into the main hallway, where a built-in drop zone with drawers, cubbies, and hooks keeps things organized right at the entry from the garage. A second bedroom offers wide views and easy access to a full hall bathroom with a tub and shower combo. Head upstairs to find the true showpiece of the home, a massive 1,547 square foot loft open to the living room below. Extra thick subflooring keeps the space quiet, and multiple windows bring in natural light throughout. Whether you picture it as a game room, media room, second living space, or additional bedrooms, this space is ready for however you want to use it, and a small dry bar area with room for a mini fridge makes entertaining up there that much easier. The attached garage offers 2,700 square feet of fully finished, climate-controlled space with a metal ceiling matching the home, its own dedicated HVAC system, a 14-foot insulated door tall enough for most RVs, and a 10x18 door for oversized equipment, boats, or trailers. Outside, you&#39;ll love the wraparound covered porch and patio, ideal for entertaining or simply enjoying the wide open Kansas sky. Indoor and outdoor surround sound speakers stay with the home, and the property also qualifies for a 5-year transferrable tax rebate that hasn&#39;t started yet, meaning the new owner gets the full benefit of all five years. Homes built with this level of quality, on this much land, don&#39;t come up often. Schedule your private tour today!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="16078 Bluff St, Cheney, KS, 67025">
-        <input type="hidden" name="message" value="I am interested in the property at 16078 Bluff St, Cheney, KS, 67025 (MLS# 675411). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 16078 Bluff St, Cheney, KS, 67025 (MLS# 675411). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

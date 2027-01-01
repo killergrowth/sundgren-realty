@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-terminated pill">Inactive</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>BUILDER INCENTIVE ON THIS HOME Buyer will receive 5 years of FREE HOA dues upon successful closing of this home. This is the stunning Adriana plan with 5-bedrooms and 3 baths with a walk out pit basement to easily access your back yard. The exterior boasts elegant brick columns and entry on the vaulted front porch, creating a warm and inviting entrance. You’ll love the large covered concrete deck out back! The spacious 3-car garage offers ample parking and storage. Inside, the main upstairs living areas feature LVP flooring, providing both durability and style. A cozy electric fireplace is the focal point of the living room, surrounded by custom floating shelves, perfect for displaying your favorite decor. The basement is also finished and has extremely large bedrooms. The kitchen is a chef&#39;s dream, equipped with a custom outside-vented range hood, under-cabinet lighting with hidden outlets, and sleek cabinetry. The master bedroom features a soft-close barn door and built in shelving, adding a touch of elegance. The master bath is a true retreat as is expected in a home from Paul Gray. This home combines thoughtful design with modern amenities, making it a perfect blend of comfort and style in a prime lakeside location. Information deemed reliable but not guaranteed and may change without notice. Taxes shown on vacant lot. Specials may not be entirely spread yet and are shown as estimates. Price includes well, sprinkler, sod, &amp; landscape! There is a $250 mailbox fee at closing.</p>
     </div>
@@ -205,8 +207,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -216,13 +218,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="9658 Cedar Lane, Maize, KS, 67101">
-        <input type="hidden" name="message" value="I am interested in the property at 9658 Cedar Lane, Maize, KS, 67101 (MLS# 664682). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 9658 Cedar Lane, Maize, KS, 67101 (MLS# 664682). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>

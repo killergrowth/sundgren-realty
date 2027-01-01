@@ -63,12 +63,23 @@
         <img src="https://cdn.repliers.io/southcentralkansas/IMG-683215_a5748244a38a70f8dbd9fccc228ba86ba7dd8b47a9f9b249896461d2ee93667f.jpg" alt="Primary property photo" loading="eager">
       </button>
       <div class="sg-mosaic-strip">
-
+      <button class="sg-mosaic-thumb" data-idx="1" aria-label="View photo 2" type="button">
+        <img src="https://cdn.repliers.io/southcentralkansas/IMG-683215_35f2317536c904960f735e285a73d8a63eb75c299a8fb6a8682faf95914f0c1a.jpg" alt="Property photo 2" loading="lazy">
+        
+      </button>
+      <button class="sg-mosaic-thumb" data-idx="2" aria-label="View photo 3" type="button">
+        <img src="https://cdn.repliers.io/southcentralkansas/IMG-683215_6776c10a5e2e61d54b772ed04b8db0918929298c3d1d4270d8b183da5ae11914.jpg" alt="Property photo 3" loading="lazy">
+        
+      </button>
+      <button class="sg-mosaic-thumb" data-idx="3" aria-label="View photo 4" type="button">
+        <img src="https://cdn.repliers.io/southcentralkansas/IMG-683215_b431b907ab3c434d44d5d6c31291c93e648e4ebfc060ee11d59311f8b964780f.jpg" alt="Property photo 4" loading="lazy">
+        <div class="sg-mosaic-more" aria-hidden="true">+16 more</div>
+      </button>
       </div>
     </div>
     <div class="sg-gallery-bar">
       <button class="sg-gallery-all-btn" id="sg-view-all" type="button">
-        <i class="fas fa-images"></i> View all 1 photo
+        <i class="fas fa-images"></i> View all 20 photos
       </button>
     </div>
   </section>
@@ -83,7 +94,7 @@
 
   <script>
   (function(){
-    var srcs = ["https://cdn.repliers.io/southcentralkansas/IMG-683215_a5748244a38a70f8dbd9fccc228ba86ba7dd8b47a9f9b249896461d2ee93667f.jpg"];
+    var srcs = ["https://cdn.repliers.io/southcentralkansas/IMG-683215_a5748244a38a70f8dbd9fccc228ba86ba7dd8b47a9f9b249896461d2ee93667f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_35f2317536c904960f735e285a73d8a63eb75c299a8fb6a8682faf95914f0c1a.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_6776c10a5e2e61d54b772ed04b8db0918929298c3d1d4270d8b183da5ae11914.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_b431b907ab3c434d44d5d6c31291c93e648e4ebfc060ee11d59311f8b964780f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_855939c689e92608bbbac4cb38b7583e0513e87ae29e670668ef0c7d24a2c3bb.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_3dac54c202b1a9f4a4dda54d505a1841db133a16194d9e69bc4e4d3ad4d6126d.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_15007e6e0c3c2d229a7d9ebfe1e17b5ce9fa25c428d148f767043f071d554704.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_6a4c3d30c8c074112c43afebc4f56ef20a22794c7ee7d1da85edce20718bc55b.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_24cfd5574c83fda6468f586b9be9115a1c9e7af76a482c1c8fc3df1d19aab36f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_fbf57aa105ced776b6ae8eb7e11ac9e7a9022d9d03393c3793556de71bd2767a.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_c34b5cd00027dbcf2549a7e60a2d3031c69ef6d3da3314dde163514044784984.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_e29dcbf0070acc45252512b470b5fc3866cfe13a6c27f0ef8dfbe25853035e32.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_ce2781aec6c7098301e7a40882c78dc831dfa640c5550c642671510f5f6c8444.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_4f08bfc4c731711f950eddea9491d7aa71976aad5f4f9bfeb047e7ba3e86d045.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_536398d68040de678321bec63c215c2bcdf67f932964bae09e578d46fa82296f.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_1f70e08b6b67b32f1a93e938c94ced2b911e92c16d65ccb9491f1006387b3615.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_c67bb0e14a01505d331e1c72c369e6f8a62a9a6f52dcea095a5d22aa093ead10.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_66aa21c5c3e4ba0ad148502adb6bfa01cd29003ad678f18ed46609dedc06f296.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_64ea72a37d1d6210c7f8b5008a50caa0b78bb0ce2176eef14bea4ecc5a314d3e.jpg","https://cdn.repliers.io/southcentralkansas/IMG-683215_c1972c6475eb1fea8bd42cfe4153ae6cbd47aed28a388b7d27e783ca3b0bb1b4.jpg"];
     var lb = document.getElementById('sg-lightbox');
     var lbImg = document.getElementById('sg-lightbox-img');
     var lbCtr = document.getElementById('sg-lightbox-counter');
@@ -139,7 +150,7 @@
         <div style="margin-top:32px;">
           <div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
-      <p>New year, new home, new possibilities and SO much space! Situated on a spacious .25 acre lot, this ranch style home offers plenty of room both inside AND out. The main level features great natural lighting and two full bathrooms, while the basement offers additional living space with a beautiful stone fireplace and TWO bonus rooms. One of which is particularly spacious and features a sizable adjoining room that could be utilized as a walk in closet, home office, or hobby space. Outside you’ll find a large, fully privacy fenced backyard with a covered patio perfect for enjoying the warmer months ahead. The patio offers direct access to the attached two car garage, making it easy to clean up muddy paws or shoes before entering the home. The garage also features built in storage, providing plenty of space to stay organized. A great home with a functional layout and plenty of flexibility to make it your own. Showings Start Friday 1/1/27!</p>
+      <p>New year, new home, new possibilities and SO much space! Situated on a spacious .25 acre lot, this ranch style home offers plenty of room both inside AND out. The main level features great natural lighting and two full bathrooms, while the basement offers additional living space with a beautiful stone fireplace and TWO bonus rooms. One of which is particularly spacious and features a sizable adjoining room that could be utilized as a walk in closet, home office, or hobby space. Outside you’ll find a large, fully privacy fenced backyard with a covered patio perfect for enjoying the warmer months ahead. The patio offers direct access to the attached two car garage, making it easy to clean up muddy paws or shoes before entering the home. The garage also features built in storage, providing plenty of space to stay organized. A great home with a functional layout and plenty of flexibility to make it your own.</p>
     </div>
           
   <div class="info-card" style="margin-top:24px;">
