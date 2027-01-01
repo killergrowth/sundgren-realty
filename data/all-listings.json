@@ -126,7 +126,7 @@
     "state": "KS",
     "lat": 37.684498,
     "lng": -96.936253,
-    "price": 394500,
+    "price": 350000,
     "beds": 2,
     "baths": 2,
     "sqft": "1400",
@@ -139,7 +139,7 @@
     "agentName": "Phillip Solorio",
     "agentPhone": "3163230218",
     "agentEmail": "",
-    "previousPrice": 435000
+    "previousPrice": 394500
   },
   {
     "slug": "12155-hwy-54-augusta-ks-667337",
@@ -16512,7 +16512,7 @@
     "state": "KS",
     "lat": 37.696818,
     "lng": -97.488374,
-    "price": 484000,
+    "price": 475000,
     "beds": 3,
     "baths": 2,
     "sqft": "1828",
@@ -16525,7 +16525,7 @@
     "agentName": "Christine M Ketzner",
     "agentPhone": "3166195709",
     "agentEmail": "",
-    "previousPrice": 489000
+    "previousPrice": 484000
   },
   {
     "slug": "6237-central-park-ct-bel-aire-ks-668117",
@@ -93077,7 +93077,7 @@
     "state": "KS",
     "lat": 37.609429,
     "lng": -97.33816,
-    "price": 130000,
+    "price": 125000,
     "beds": 3,
     "baths": 2,
     "sqft": "1148",
@@ -93089,7 +93089,8 @@
     "isSundgren": false,
     "agentName": "Nick Singer",
     "agentPhone": "3167372819",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 130000
   },
   {
     "slug": "1302-shelden-st-el-dorado-ks-672502",
