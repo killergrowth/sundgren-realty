@@ -12309,7 +12309,7 @@
     "state": "KS",
     "lat": 37.670302,
     "lng": -97.504829,
-    "price": 545000,
+    "price": 535000,
     "beds": 5,
     "baths": 3,
     "sqft": "3357",
@@ -12322,7 +12322,7 @@
     "agentName": "Garrett J Pepper",
     "agentPhone": "3169920375",
     "agentEmail": "",
-    "previousPrice": 555000
+    "previousPrice": 545000
   },
   {
     "slug": "20707-sunset-ridge-rose-hill-ks-677307",
@@ -89555,7 +89555,7 @@
     "state": "KS",
     "lat": 37.681938,
     "lng": -96.972886,
-    "price": 140000,
+    "price": 120000,
     "beds": 2,
     "baths": 1,
     "sqft": "884",
@@ -89567,7 +89567,8 @@
     "isSundgren": false,
     "agentName": "Peggy Griffith",
     "agentPhone": "3169902075",
-    "agentEmail": ""
+    "agentEmail": "",
+    "previousPrice": 140000
   },
   {
     "slug": "763-custer-ave-wichita-ks-678169",
