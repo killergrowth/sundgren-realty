@@ -112,7 +112,7 @@
     lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
     document.addEventListener('keydown',function(e){ if(!lb.classList.contains('active')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') open((cur-1+srcs.length)%srcs.length); if(e.key==='ArrowRight') open((cur+1)%srcs.length); });
   })();
-  </script><div class="sg-photo-pills"><span class="pill-active pill">Active</span><span class="pill sg-type-pill">Residential</span></div></div>
+  </script><div class="sg-photo-pills"><span class="pill-pending pill">Pending</span><span class="pill sg-type-pill">Residential</span></div></div>
 
         <div class="stat-row">
     <div class="stat-cell">
@@ -148,7 +148,9 @@
   </div>
 
         <div style="margin-top:32px;">
-          <div class="desc-section">
+          <div class="desc-section" style="border-left-color:#2563eb;">
+        <p style="margin:0;font-size:14px;line-height:1.75;"><strong>This property is now under contract.</strong> See our other great properties <a href="/listings/" style="color:var(--yellow-dark);font-weight:700;">here</a>.</p>
+      </div><div class="desc-section">
       <h3 class="desc-section-title"><i class="fas fa-home"></i> Property Description</h3>
       <p>Presenting a rare opportunity to own one of the Flint Hills’ most extraordinary luxury estates, this exceptional residence combines timeless architecture, refined craftsmanship, and breathtaking natural surroundings. From the moment you arrive, the home captivates with its stately presence, grand circle drive, and oversized 3-car side-load garage, all perfectly positioned amidst the rolling prairie landscape. Inside, the grand foyer opens to an awe-inspiring great room highlighted by soaring ceilings, walnut flooring, a dramatic stone fireplace, and expansive walls of windows framing panoramic views of the private grounds. Designed for both elevated entertaining and everyday luxury, the formal dining room overlooks the rose garden and features an exquisite domed ceiling creating an unforgettable setting for hosting guests. At the heart of the home lies a chef’s dream kitchen appointed with top-tier appliances, custom cabinetry, granite countertops, double ovens, a professional-grade Wolf gas range with hood, Dacor warming drawer, appliance garage, built-in refrigerator, dual refrigerator drawers, oversized island with seating, commissioned tile/art backsplash from Italy, breakfast nook, and an expansive walk-in pantry. The adjoining hearth room offers warmth and sophistication with cathedral ceilings, custom built-ins, fireplace, and seamless access to the outdoor living spaces. The private primary wing is a luxurious retreat showcasing serene backyard views, a cozy fireplace, custom walk-in closets, and a spa-inspired bath complete with hand made cabinetry, barrel ceiling with chandelier, heated flooring, a steam shower, soaking tub, dual vanities, and designer finishes throughout. A handsome walnut lined executive library with a fireplace, built-ins and double glass doors provides the perfect work-from-home sanctuary. The main level also boasts 2 additional bedrooms each with walk-in closets, an adjoining bathroom, spacious laundry room and powder bath for guests. The walk-out lower level was thoughtfully designed for upscale entertaining and recreation, featuring multiple gathering spaces, a fireplace, game room, &quot;diner&quot;, state of the art theater room, restaurant-style wet bar with wine cellar, and three spacious guest suites, 2 baths and generous storage throughout. Outdoors, the estate transforms into a private resort. The meticulously landscaped grounds include a stunning saltwater pool with fountains, outdoor fireplace, screened patio with hot tub, raised garden beds, irrigation well, and expansive entertaining areas designed to embrace the beauty of the Flint Hills. Adding to the property’s uniqueness is a producing vineyard with Chambourcin and Chancellor grapes — an exceptionally rare amenity in Kansas luxury real estate. Perfectly positioned overlooking the natural prairie grasslands and just minutes from the nationally renowned Flint Hills National Golf Club, this exceptional estate offers an unparalleled combination of sophistication, privacy, and lifestyle. A truly once-in-a-generation offering. ALMOST ALL THE ESTATE LOTS IN FLINT HILLS NATIONAL ARE SOLD, SO THIS IS A RARE OPPORTUNITY TO BUY A CUSTOM HOME ON AN ESTATE LOT WITH AN ABUNDANCE OF UPGRADES!!! MAKE AN OFFER!!!</p>
     </div>
@@ -209,8 +211,8 @@
           <div class="sg-contact-col">
             
     <div class="info-card info-card--sticky">
-      <h4 style="margin:0 0 4px;font-size:17px;">Interested in this property?</h4>
-      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out to schedule a showing.</p>
+      <h4 style="margin:0 0 4px;font-size:17px;">Interested in properties like this?</h4>
+      <p style="font-size:13px;color:var(--text-light);margin:0 0 18px;line-height:1.5;">Call us directly or drop your info and we&#39;ll reach out.</p>
 
       <a href="tel:3163217112" class="btn-bid" style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;">
         <i class="fas fa-phone"></i> (316) 321-7112
@@ -220,13 +222,13 @@
 
       <form id="sg-contact-form" style="display:flex;flex-direction:column;gap:10px;">
         <input type="hidden" name="interest" value="224 Cedar Ridge Ct, Andover, KS, 67002">
-        <input type="hidden" name="message" value="I am interested in the property at 224 Cedar Ridge Ct, Andover, KS, 67002 (MLS# 673688). Please contact me to schedule a showing.">
+        <input type="hidden" name="message" value="I am interested in properties similar to 224 Cedar Ridge Ct, Andover, KS, 67002 (MLS# 673688). Please contact me.">
         <input type="text" name="name" placeholder="Your Name" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <input type="email" name="email" placeholder="Email Address" required
           style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;box-sizing:border-box;">
         <button type="submit" class="btn-bid" style="width:100%;justify-content:center;">
-          Contact Me About This Listing
+          Get In Touch
         </button>
         <p id="sg-form-msg" style="display:none;font-size:13px;text-align:center;margin:0;"></p>
       </form>
